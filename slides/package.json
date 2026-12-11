@@ -8,7 +8,7 @@
     "pdf": "slidev export slides.md --wait-until load --timeout 180000 --wait 20000 --output pdf/pitch.pdf && slidev export ja.md --wait-until load --timeout 180000 --wait 20000 --output pdf/pitch-ja.pdf"
   },
   "dependencies": {
-    "hono": "4.13.23"
+    "hono": "5.0.0"
   },
   "devDependencies": {
     "@slidev/cli": "53.2.1",
