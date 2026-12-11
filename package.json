@@ -69,7 +69,7 @@
     "drizzle-orm": "catalog:",
     "effect": "^4.2.1",
     "fbtee": "^6.0.1",
-    "hono": "4.13.23",
+    "hono": "5.0.0",
     "jotai": "^3.1.0",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.89.0",
