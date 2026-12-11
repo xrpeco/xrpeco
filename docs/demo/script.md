@@ -81,3 +81,4 @@ v3 (`--style v3`) は `tools/demo/out/demo-v3.{ja,en}.mp4` を書きます（圧
 
 - `film51`: `--scenes proxy`。撮る端末で新しいウォレットを作って撮る。09-offline-arch に使い、ナレーションも代理報告と紙の商品券の話にする (`V3_TEXT`)。
 - `film52`: `--scenes return --return-tx 1A4D0566D1070C4A588763FE156F677B9CF8AEF67A41CF8B89FA5735C9EC48D2`。再被災の上乗せの EscrowCreate をエクスプローラーで見せ、06b-repeat に使う。
+- `film53`: `--storage-state tools/demo/out/staff.json --scenes eligibility`。被害マップのあとにオラクルの表（スコアバー）を撮る。04-statute に使う。

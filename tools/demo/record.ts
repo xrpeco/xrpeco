@@ -1117,6 +1117,8 @@ const reliefScenes: Array<Scene> = [
     name: 'eligibility',
     run: async (page) => {
       await openReady(page, '/relief');
+      // The damage map first: the reports drop in over about 7 s, then the wards pulse.
+      await scrollTo(page.locator('main #damage-map'), 10);
       await scrollTo(page.locator('main table').first(), 8);
       await show(page.locator('main table').first().locator('tbody tr').last(), 6);
       // Layer 1's AI oracle: each ward's AI counts beside the municipal tally, its score and severity tier (which sizes

@@ -83,3 +83,4 @@ v3 (`--style v3`) writes `tools/demo/out/demo-v3.{ja,en}.mp4` (compressed into `
 
 - `film51`: `--scenes proxy`, filmed with a fresh wallet on the device. Used for 09-offline-arch, whose narration then tells of proxy safety reports and paper vouchers (`V3_TEXT`).
 - `film52`: `--scenes return --return-tx 1A4D0566D1070C4A588763FE156F677B9CF8AEF67A41CF8B89FA5735C9EC48D2`. Shows the repeat-disaster top-up's EscrowCreate on the explorer, for 06b-repeat.
+- `film53`: `--storage-state tools/demo/out/staff.json --scenes eligibility`. Films the damage map, then the oracle table with its score bars. Used for 04-statute.

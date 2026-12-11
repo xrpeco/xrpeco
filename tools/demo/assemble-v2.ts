@@ -461,6 +461,15 @@ const BEATS = (lang === 'ja' ? beatsJa() : beatsEn()).map((beat) =>
 // v3 shows the app full screen and keeps two of v2's cards: the opening (the three walls) and the closing trust
 // boundary. The top-up beat shows its EscrowCreate on the explorer, the offline beat /proxy (record.ts return, proxy).
 const V3_CLIPS = new Map<string, NonNullable<BeatSpec['clip']>>([
+  // The damage map, then the oracle table with its score bars.
+  [
+    '04-statute',
+    {
+      end: 33,
+      file: `${OUT_DIR}/film53${lang === 'ja' ? '' : '-en'}/01-eligibility.mp4`,
+      start: 0.5,
+    },
+  ],
   [
     '06b-repeat',
     { file: `${OUT_DIR}/film52${lang === 'ja' ? '' : '-en'}/02-return.mp4`, start: 0.3 },
