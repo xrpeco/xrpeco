@@ -135,13 +135,15 @@ export default function DamageMap({
           crossOrigin: true,
           maxZoom: 18,
           minZoom: 9,
-        }).addTo(map);
-        // A dim, grey base so the heat colours carry the picture.
-        // On the tile pane, not the layer's container: Leaflet creates that container lazily, so a filter set on it
-        // right after addTo() could be lost and the base map stayed in colour.
-        map
-          .getPane('tilePane')
-          ?.style.setProperty('filter', 'grayscale(1) brightness(0.55) contrast(1.15)');
+        })
+          // A dim, grey base so the heat colours carry the picture. Per tile, not on the tile pane: a filter on the
+          // pane drew the hairline gaps between scaled tiles (fractional zoom) as a light grid.
+          .on('tileloadstart', ({ tile }) => {
+            tile.style.filter = 'grayscale(1) brightness(0.55) contrast(1.15)';
+          })
+          .addTo(map);
+        // The gaps between scaled tiles show the container: the same grey as the dimmed tiles.
+        map.getContainer().style.setProperty('background', 'rgb(113 113 113)');
         setLoaded({ L, layer: L.layerGroup().addTo(map), map });
       },
       () => {
@@ -170,7 +172,7 @@ export default function DamageMap({
       return TIER_COLORS[score === null ? 0 : severityTier(score)];
     };
 
-    const { latitude, longitude, magnitude, name } = SCENARIO_EPICENTRE;
+    const { latitude, longitude, magnitude } = SCENARIO_EPICENTRE;
 
     // Halos first, so the cores, labels and report dots sit on top.
     for (const zone of zones) {
@@ -253,7 +255,7 @@ export default function DamageMap({
     })
       .bindTooltip(
         element('span', {
-          textContent: `${fbs('Epicentre', 'Relief damage map: label on the scenario quake epicentre')} · ${name} M${magnitude.toFixed(1)}`,
+          textContent: `${fbs('Epicentre', 'Relief damage map: label on the scenario quake epicentre')} · ${fbs('Northern Tokyo Bay', 'Relief damage map: area name of the scenario quake epicentre (JMA: 東京湾北部)')} M${magnitude.toFixed(1)}`,
         }),
         { direction: 'right', permanent: true },
       )

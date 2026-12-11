@@ -27181,6 +27181,17 @@
         }
       ],
       "types": []
+    },
+    "1rl64umR1dDlhkwv0ENdnA==": {
+      "description": "Relief damage map: area name of the scenario quake epicentre (JMA: 東京湾北部)",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "東京湾北部",
+          "variations": {}
+        }
+      ],
+      "types": []
     }
   }
 }

@@ -17,9 +17,10 @@ import {
 import type { SharedData } from '../src/lib/shared.ts';
 import useTask from '../src/lib/useTask.ts';
 import { evaluateEligibility, summarizeDonorFlows } from '../src/relief/engine.ts';
-import { attestedTier } from '../src/relief/oracle.ts';
+import { attestationView, attestedTier } from '../src/relief/oracle.ts';
 import { eligibleZoneCount, reliefTotals } from '../src/relief/totals.ts';
 import AccessibleClaimsCard from '../src/relief/ui/AccessibleClaimsCard.tsx';
+import DamageMap from '../src/relief/ui/DamageMap.tsx';
 import DonorFlowCard from '../src/relief/ui/DonorFlowCard.tsx';
 import EscrowMonitor from '../src/relief/ui/EscrowMonitor.tsx';
 import LawBasisCard from '../src/relief/ui/LawBasisCard.tsx';
@@ -173,6 +174,17 @@ export default function ReliefPage() {
             </p>
           </div>
         </div>
+
+        {/* First on the page: judges open /relief from the public link. Not a table, so the statute table stays the
+            page's first table (tools/demo/record.ts films it). */}
+        <DamageMap
+          wards={
+            oracle !== null && oracle !== 'failed' && oracle.attestation !== null
+              ? (attestationView(oracle.attestation)?.wards ?? null)
+              : null
+          }
+          zones={zones}
+        />
 
         <ul className="steps steps-vertical w-full text-sm sm:steps-horizontal">
           <li className="step step-primary">

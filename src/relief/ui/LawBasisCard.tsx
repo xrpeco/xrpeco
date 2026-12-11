@@ -12,9 +12,7 @@ import {
   wideAreaThreshold,
   type Prefecture,
 } from '../law.ts';
-import { attestationView } from '../oracle.ts';
 import { type DisasterZone, intensityLabel } from '../types.ts';
-import DamageMap from './DamageMap.tsx';
 import OracleCard, { type OracleRead } from './OracleCard.tsx';
 import { STACKED_TABLE } from './reliefView.ts';
 
@@ -105,11 +103,6 @@ export default function LawBasisCard({
     prefecture.municipalities.reduce((sum, item) => sum + lostHomesEquivalent(item.tally), 0),
   );
   const wideDestroyed = prefecture.municipalities.reduce((sum, item) => sum + item.tally.lost, 0);
-  // The same published attestation OracleCard shows below; the map only colours the wards by it.
-  const scored =
-    oracle !== null && oracle !== 'failed' && oracle.attestation !== null
-      ? (attestationView(oracle.attestation)?.wards ?? null)
-      : null;
   // Each is the column header on a wide screen and the cell's own label on a phone (STACKED_TABLE).
   const column = {
     homes: fbs(
@@ -149,8 +142,6 @@ export default function LawBasisCard({
           would report after this scenario’s quake.
         </fbt>
       </p>
-      {/* A map, not a table: the statute table below stays the page's first table (tools/demo/record.ts films it). */}
-      <DamageMap wards={scored} zones={zones} />
       <div
         role="region"
         tabIndex={0}
