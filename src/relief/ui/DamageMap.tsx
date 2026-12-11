@@ -98,10 +98,40 @@ const reportPopup = (report: (typeof ORACLE_SCENARIO.reports)[number]) => {
   return root;
 };
 
+/** The household picked on the page, pinned in its ward with what the statutes and donors' rules pay it. */
+export type MapHousehold = {
+  grants: ReadonlyArray<{ rlusd: number; title: string }>;
+  id: string;
+  name: string;
+  totalRlusd: number;
+  zoneId: string;
+};
+
+const householdPopup = (household: MapHousehold) => {
+  const root = document.createElement('div');
+  root.replaceChildren(
+    element('strong', { textContent: household.name }),
+    element('div', {
+      className: 'font-mono font-semibold',
+      textContent: `${household.totalRlusd.toLocaleString(undefined, { maximumFractionDigits: 2, minimumFractionDigits: 2 })} RLUSD`,
+    }),
+    ...household.grants.map(({ rlusd, title }) =>
+      element('div', {
+        className: 'text-xs',
+        textContent: `${title}: ${rlusd.toLocaleString(undefined, { maximumFractionDigits: 2, minimumFractionDigits: 2 })}`,
+      }),
+    ),
+  );
+
+  return root;
+};
+
 export default function DamageMap({
+  household = null,
   wards,
   zones,
 }: {
+  household?: MapHousehold | null;
   /** The published attestation's wards; null while it loads or when none is recorded (every ward then shows grey). */
   wards: ReadonlyArray<WardScore> | null;
   zones: ReadonlyArray<DisasterZone>;
@@ -261,6 +291,41 @@ export default function DamageMap({
       )
       .addTo(layer);
 
+    // The picked household: a pin just south of its ward's centre, so it does not hide the ward's label.
+    const home = household && zones.find((zone) => zone.id === household.zoneId);
+
+    if (household && home) {
+      L.marker([home.lat - 0.011, home.lng - 0.003], {
+        icon: L.divIcon({
+          className: '',
+          html: element('div', {
+            className:
+              'flex size-7 items-center justify-center rounded-full border-2 border-white bg-primary text-xs font-bold text-primary-content shadow-lg',
+            textContent: '¥',
+          }),
+          iconAnchor: [14, 14],
+          iconSize: [28, 28],
+        }),
+        keyboard: true,
+        title: household.name,
+        zIndexOffset: 1000,
+      })
+        .bindTooltip(
+          element('span', {
+            textContent: `${household.totalRlusd.toLocaleString(undefined, { maximumFractionDigits: 2, minimumFractionDigits: 2 })} RLUSD`,
+          }),
+          {
+            className: 'font-mono font-semibold',
+            direction: 'left',
+            offset: [-12, 0],
+            // On hover only: always shown it covered the Taito or Edogawa label, the wards are that close.
+            permanent: false,
+          },
+        )
+        .bindPopup(() => householdPopup(household))
+        .addTo(layer);
+    }
+
     // Reports drop in by the minute they were posted, coloured like the ward they fall in (grey outside the five).
     const reports = [...ORACLE_SCENARIO.reports].sort((a, b) => a.minutesAfter - b.minutesAfter);
 
@@ -331,7 +396,7 @@ export default function DamageMap({
     }
 
     return draw(loaded);
-  }, [loaded, scoreKey, replays]);
+  }, [loaded, scoreKey, replays, household?.id, household?.totalRlusd]);
 
   if (failed) {
     return (
@@ -399,6 +464,19 @@ export default function DamageMap({
             Damage report
           </fbt>
         </li>
+        {household ? (
+          <li className="badge gap-1.5 badge-outline">
+            <span
+              aria-hidden
+              className="flex size-4 items-center justify-center rounded-full bg-primary text-[0.6rem] font-bold text-primary-content"
+            >
+              ¥
+            </span>
+            <fbt desc="Relief damage map: legend entry for the pin of the household picked on the page; tapping it shows its grants">
+              Household picked below (tap for its grants)
+            </fbt>
+          </li>
+        ) : null}
       </ul>
       <p className="max-w-prose text-xs text-base-content/70">
         <fbt desc="Relief damage map: what the circles and dots mean and that the data is synthetic">

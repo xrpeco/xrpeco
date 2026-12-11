@@ -27192,6 +27192,17 @@
         }
       ],
       "types": []
+    },
+    "z0WIkMa2LJlK4Cgj1wmL3g==": {
+      "description": "Relief damage map: legend entry for the pin of the household picked on the page; tapping it shows its grants",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "下で選んだ世帯（押すと給付額）",
+          "variations": {}
+        }
+      ],
+      "types": []
     }
   }
 }

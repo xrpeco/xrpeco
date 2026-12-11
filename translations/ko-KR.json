@@ -27192,6 +27192,17 @@
         }
       ],
       "types": []
+    },
+    "z0WIkMa2LJlK4Cgj1wmL3g==": {
+      "description": "Relief damage map: legend entry for the pin of the household picked on the page; tapping it shows its grants",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "아래에서 고른 세대(누르면 급부액)",
+          "variations": {}
+        }
+      ],
+      "types": []
     }
   }
 }

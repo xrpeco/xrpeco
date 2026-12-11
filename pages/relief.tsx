@@ -183,6 +183,15 @@ export default function ReliefPage() {
               ? (attestationView(oracle.attestation)?.wards ?? null)
               : null
           }
+          household={{
+            grants: evaluation.grants
+              .filter((grant) => grant.eligible)
+              .map((grant) => ({ rlusd: grant.amountRlusd, title: grant.donorTitle })),
+            id: selectedHousehold.id,
+            name: selectedHousehold.name,
+            totalRlusd: evaluation.totalRlusd,
+            zoneId: selectedHousehold.zoneId,
+          }}
           zones={zones}
         />
 
