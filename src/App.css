@@ -1,0 +1,151 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/space-grotesk';
+@import 'tailwindcss';
+
+/*
+ * daisyUI provides the components and exactly two themes: `eco` (light, default) and `eco-dark`
+ * (used when the OS prefers dark). A visitor can pin Light or Dark from the theme menu; the choice
+ * is stored in localStorage and applied before first paint (see `head.script` in void.config.ts).
+ * Palette: 藍 indigo (primary), 朱 vermilion (secondary), 青竹 teal (accent) on washi paper / sumi ink.
+ * Every `*-content` pair, the base text, and each color used as text on `base-100` clear WCAG AA (4.5:1).
+ */
+@plugin 'daisyui' {
+  logs: false;
+  themes: false;
+  /* Components no screen uses. A screen that needs one removes its name from this list. */
+  exclude:
+    aura, breadcrumbs, calendar, carousel, diff, fab, filter, footer, glass, hover3d, hovergallery,
+    kbd, mask, megamenu, mockup, navbar, otp, radialprogress, range, rating, stack, swap,
+    textrotate, typography, validator;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'eco';
+  default: true;
+  color-scheme: light;
+  --color-base-100: oklch(98.8% 0.006 85);
+  --color-base-200: oklch(96% 0.009 85);
+  --color-base-300: oklch(90.5% 0.013 85);
+  --color-base-content: oklch(24% 0.03 265);
+  --color-primary: oklch(43% 0.13 265);
+  --color-primary-content: oklch(98.8% 0.006 85);
+  --color-secondary: oklch(54% 0.19 35);
+  --color-secondary-content: oklch(98.8% 0.006 85);
+  --color-accent: oklch(50% 0.09 190);
+  --color-accent-content: oklch(98.8% 0.006 85);
+  --color-neutral: oklch(27% 0.03 265);
+  --color-neutral-content: oklch(96% 0.009 85);
+  --color-info: oklch(50% 0.14 245);
+  --color-info-content: oklch(98.8% 0.006 85);
+  --color-success: oklch(50% 0.12 150);
+  --color-success-content: oklch(98.8% 0.006 85);
+  --color-warning: oklch(50% 0.12 65);
+  --color-warning-content: oklch(98.8% 0.006 85);
+  --color-error: oklch(52% 0.19 27);
+  --color-error-content: oklch(98.8% 0.006 85);
+  --radius-selector: 0.6rem;
+  --radius-field: 0.8rem;
+  --radius-box: 1.25rem;
+  --size-selector: 0.25rem;
+  /* A default (md) button, input, select or tab is 44 px tall: a comfortable touch target. */
+  --size-field: 0.275rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin 'daisyui/theme' {
+  name: 'eco-dark';
+  prefersdark: true;
+  color-scheme: dark;
+  --color-base-100: oklch(19% 0.02 265);
+  --color-base-200: oklch(16% 0.018 265);
+  --color-base-300: oklch(29% 0.024 265);
+  --color-base-content: oklch(93% 0.01 85);
+  --color-primary: oklch(75% 0.11 265);
+  --color-primary-content: oklch(19% 0.04 265);
+  --color-secondary: oklch(73% 0.14 40);
+  --color-secondary-content: oklch(19% 0.04 40);
+  --color-accent: oklch(77% 0.1 190);
+  --color-accent-content: oklch(19% 0.03 190);
+  --color-neutral: oklch(32% 0.025 265);
+  --color-neutral-content: oklch(93% 0.01 85);
+  --color-info: oklch(75% 0.12 245);
+  --color-info-content: oklch(19% 0.03 245);
+  --color-success: oklch(76% 0.13 150);
+  --color-success-content: oklch(19% 0.03 150);
+  --color-warning: oklch(83% 0.14 82);
+  --color-warning-content: oklch(21% 0.04 70);
+  --color-error: oklch(71% 0.16 25);
+  --color-error-content: oklch(19% 0.03 25);
+  --radius-selector: 0.6rem;
+  --radius-field: 0.8rem;
+  --radius-box: 1.25rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.275rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@theme {
+  --font-sans:
+    'Inter Variable', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* daisyUI draws these at 60% opacity, 4.3:1 on the light base-100; 75% clears AA (4.5:1) in both themes. It sets
+ * them in the utilities layer, so this must sit there too. A label with its own text color (text-error) keeps it. */
+@layer utilities {
+  .stat-title,
+  .stat-desc,
+  .table :where(thead, tfoot),
+  .label:not([class*='text-error'], [class*='text-warning'], [class*='text-success']) {
+    color: color-mix(in oklab, var(--color-base-content) 75%, transparent);
+  }
+
+  /* Idle tabs are drawn at 50%: 3.1:1 on the light page. The selected one keeps daisyUI's full color. */
+  .tab:not(
+    .tab-active,
+    :checked,
+    [aria-selected='true'],
+    [aria-current]:not([aria-current='false'])
+  ) {
+    color: color-mix(in oklab, var(--color-base-content) 75%, transparent);
+  }
+
+  /* Table cells shrink aggressively; keep direct status/tier badges single-line so fixed-height daisyUI badges never clip. */
+  .table :where(td, th) > .badge {
+    white-space: nowrap;
+  }
+}
+
+/*
+ * Printing one card (a paper voucher): with a `.print-target` on the page, everything in <main> is hidden and only
+ * that card's subtree is visible, lifted to the page origin in black on white. Without the class (a plain Ctrl+P)
+ * nothing here applies. src/lib/print.ts adds the class on `beforeprint` and removes it on `afterprint`.
+ */
+@media print {
+  body:has(.print-target) #main * {
+    visibility: hidden;
+  }
+
+  body:has(.print-target) #main .print-target,
+  body:has(.print-target) #main .print-target * {
+    visibility: visible;
+  }
+
+  body:has(.print-target) #main .print-target {
+    position: fixed;
+    inset: 0 auto auto 0;
+    width: 100%;
+    margin: 0;
+    padding: 16mm;
+    border: 0;
+    background: #fff;
+    box-shadow: none;
+    color: #000;
+  }
+}

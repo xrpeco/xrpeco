@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="noindex" name="robots" />
+    <meta content="#fdfbf7" name="theme-color" />
+    <title>Offline 圏外 | xrpeco</title>
+    <script>
+      // Same mapping and colors as the head script in void.config.ts.
+      try {
+        var theme = localStorage.getItem('eco:theme') || localStorage.getItem('theme');
+        var dark =
+          theme === 'eco'
+            ? false
+            : theme === 'eco-dark'
+              ? true
+              : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.scheme = dark ? 'dark' : 'light';
+        document
+          .querySelector('meta[name="theme-color"]')
+          .setAttribute('content', dark ? '#0f141d' : '#fdfbf7');
+      } catch (error) {}
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #fdfbf7;
+        --content: #181f2e;
+        --muted: #575e6c;
+        --accent: #2c4a96;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #0f141d;
+          --content: #ebe7e0;
+          --muted: #a0a5ae;
+          --accent: #8cadf4;
+        }
+      }
+      [data-scheme='light'] {
+        color-scheme: light;
+        --background: #fdfbf7;
+        --content: #181f2e;
+        --muted: #575e6c;
+        --accent: #2c4a96;
+      }
+      [data-scheme='dark'] {
+        color-scheme: dark;
+        --background: #0f141d;
+        --content: #ebe7e0;
+        --muted: #a0a5ae;
+        --accent: #8cadf4;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        align-items: center;
+        background: var(--background);
+        color: var(--content);
+        display: flex;
+        font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+        justify-content: center;
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 1.5rem;
+      }
+      main {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        max-width: 26rem;
+      }
+      section {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      section[hidden] {
+        display: none;
+      }
+      section + section {
+        border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent);
+        padding-top: 1.25rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        margin: 0;
+      }
+      p {
+        color: var(--muted);
+        font-size: 0.875rem;
+        line-height: 1.6;
+        margin: 0;
+      }
+      a {
+        color: var(--accent);
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+      nav {
+        display: grid;
+        gap: 0.5rem;
+        grid-template-columns: 1fr 1fr;
+      }
+      nav a {
+        border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+        border-radius: 0.5rem;
+        font-size: 1rem;
+        padding: 0.75rem;
+        text-align: center;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <svg
+        aria-label="xrpeco"
+        role="img"
+        viewBox="14 14 132 132"
+        width="48"
+        height="48"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          fill="#e0533a"
+          fill-rule="evenodd"
+          d="M26 14H134A12 12 0 0 1 146 26V134A12 12 0 0 1 134 146H26A12 12 0 0 1 14 134V26A12 12 0 0 1 26 14ZM64 26H77L68 41H55ZM26 41H134V134H107V126H125V50H35V134H26ZM46 60H114V120H46ZM55 69V111H105V69ZM63 77H97V103H63ZM71 85V95H89V85Z"
+        />
+      </svg>
+      <section lang="ja">
+        <h1>圏外です</h1>
+        <p>
+          このページは端末に保存されていません。次のページは圏外でも開けます。圏外で署名した支払い・安否・投稿は、電波が戻ってからこのアプリを開くと送られます（安否と投稿は、Android
+          の Chrome なら閉じていても送られます）。
+        </p>
+        <nav aria-label="圏外で使えるページ">
+          <a href="/pay">払う</a>
+          <a href="/receive">受け取る</a>
+          <a href="/anpi">安否</a>
+          <a href="/wallet">ウォレット</a>
+          <a href="/map">地図</a>
+          <a href="/board">掲示板</a>
+          <a href="/contacts">連絡帳</a>
+          <a href="/proxy">代理</a>
+          <a href="/disaster">災害情報</a>
+          <a href="/news">防災速報</a>
+        </nav>
+        <a href="">もう一度読み込む</a>
+      </section>
+      <section lang="en">
+        <h1>You are offline</h1>
+        <p>
+          This page is not saved on this device. These pages open offline. Payments, safety reports
+          and posts you sign offline are sent when you open this app again with signal (on Android
+          Chrome, safety reports and posts also go while it is closed).
+        </p>
+        <nav aria-label="Pages that work offline">
+          <a href="/pay">Pay</a>
+          <a href="/receive">Receive</a>
+          <a href="/anpi">Safety</a>
+          <a href="/wallet">Wallet</a>
+          <a href="/map">Map</a>
+          <a href="/board">Board</a>
+          <a href="/contacts">Contacts</a>
+          <a href="/proxy">Proxy</a>
+          <a href="/disaster">Disaster info</a>
+          <a href="/news">Alerts</a>
+        </nav>
+        <a href="">Reload</a>
+      </section>
+      <section lang="zh-CN" hidden>
+        <h1>当前离线</h1>
+        <p>
+          此页面未保存在本设备上。下列页面可离线打开。离线签名的付款、平安报告和帖子会在信号恢复后自动发送。
+        </p>
+        <nav aria-label="可离线使用的页面">
+          <a href="/pay">支付</a>
+          <a href="/receive">接收</a>
+          <a href="/anpi">平安</a>
+          <a href="/wallet">钱包</a>
+          <a href="/map">地图</a>
+          <a href="/board">公告板</a>
+          <a href="/contacts">联系人</a>
+          <a href="/proxy">代办</a>
+          <a href="/disaster">灾害信息</a>
+          <a href="/news">警报</a>
+        </nav>
+        <a href="">重新加载</a>
+      </section>
+      <section lang="ko-KR" hidden>
+        <h1>오프라인입니다</h1>
+        <p>
+          이 페이지는 이 기기에 저장되어 있지 않습니다. 아래 페이지는 오프라인에서도 열립니다.
+          오프라인에서 서명한 결제·안부·게시글은 신호가 돌아오면 자동으로 전송됩니다.
+        </p>
+        <nav aria-label="오프라인에서 쓸 수 있는 페이지">
+          <a href="/pay">결제</a>
+          <a href="/receive">받기</a>
+          <a href="/anpi">안부</a>
+          <a href="/wallet">지갑</a>
+          <a href="/map">지도</a>
+          <a href="/board">게시판</a>
+          <a href="/contacts">연락처</a>
+          <a href="/proxy">대리</a>
+          <a href="/disaster">재난 정보</a>
+          <a href="/news">경보</a>
+        </nav>
+        <a href="">다시 불러오기</a>
+      </section>
+      <section lang="vi-VN" hidden>
+        <h1>Bạn đang ngoại tuyến</h1>
+        <p>
+          Trang này chưa được lưu trên thiết bị. Các trang dưới đây mở được khi ngoại tuyến. Thanh
+          toán, báo bình an và bài đăng đã ký khi ngoại tuyến sẽ tự động gửi khi có lại sóng.
+        </p>
+        <nav aria-label="Các trang dùng được khi ngoại tuyến">
+          <a href="/pay">Thanh toán</a>
+          <a href="/receive">Nhận</a>
+          <a href="/anpi">Bình an</a>
+          <a href="/wallet">Ví</a>
+          <a href="/map">Bản đồ</a>
+          <a href="/board">Bảng tin</a>
+          <a href="/contacts">Danh bạ</a>
+          <a href="/proxy">Ủy quyền</a>
+          <a href="/disaster">Thông tin thảm họa</a>
+          <a href="/news">Cảnh báo</a>
+        </nav>
+        <a href="">Tải lại</a>
+      </section>
+      <script>
+        // The preferred language comes first; Chinese, Korean and Vietnamese appear only when asked for, Japanese
+        // and English always (the app's two main languages). `fbtee:locale` is the choice made in the app.
+        try {
+          var saved = localStorage.getItem('fbtee:locale');
+          var prefs = (saved ? [saved] : []).concat(Array.from(navigator.languages || []));
+          var sections = Array.from(document.querySelectorAll('main > section'));
+          var main = document.querySelector('main');
+          for (var i = prefs.length - 1; i >= 0; i--) {
+            var base = prefs[i].replace('_', '-').split('-')[0];
+            var hit = sections.find(function (s) {
+              return s.lang.split('-')[0] === base;
+            });
+            if (hit) {
+              hit.hidden = false;
+              main.insertBefore(hit, main.querySelector('section'));
+            }
+          }
+        } catch (error) {}
+      </script>
+    </main>
+  </body>
+</html>

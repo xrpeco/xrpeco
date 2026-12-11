@@ -1,0 +1,56 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "xrpl-family-seed"
+description = "XRPL family seed (secp256k1 s..., ed25519 sEd...)"
+regex = '''\b(sEd[rpshnaf39wBUDNEGHJKLM4PQRST7VWXYZ2bcdeCg65jkm8oFqi1tuvAxyz]{26,29}|s[rpshnaf39wBUDNEGHJKLM4PQRST7VWXYZ2bcdeCg65jkm8oFqi1tuvAxyz]{28})\b'''
+keywords = ["s"]
+
+[[rules.allowlists]]
+description = "The documented example seed from the XRPL docs"
+regexTarget = "match"
+regexes = ['''^snoPBrXtMeMyMHUVTgbuqAfg1SUTb$''']
+
+[[allowlists]]
+description = "XRPL classic addresses (public account IDs, e.g. RegularKey in tests)"
+regexTarget = "secret"
+regexes = ['''^r[1-9A-HJ-NP-Za-km-z]{24,34}$''']
+
+[[allowlists]]
+description = "RFC 6455 sample Sec-WebSocket-Key nonce"
+regexTarget = "secret"
+regexes = ['''^dGhlIHNhbXBsZSBub25jZQ==$''']
+
+[[allowlists]]
+description = "Local seed account passwords: public by design, never created in production (docs/testing.md)"
+condition = "AND"
+paths = ['''(^|/)db/demo/data\.ts$''']
+regexTarget = "match"
+regexes = ['''^password: 'eco-(organizer|organizer2|admin)-dev'$''']
+
+[[allowlists]]
+description = "Example public keys in the OpenAPI document. Scoped to these two constants: an ed25519 secret key has the same ED + 64 hex shape"
+condition = "AND"
+paths = ['''(^|/)routes/api/openapi\.json\.ts$''']
+regexTarget = "line"
+regexes = ['''const (ADDRESS_KEY|HELPER_KEY) = ''']
+
+[[allowlists]]
+description = "A P-256 Web Push public key used by one test"
+regexTarget = "secret"
+regexes = [
+  '''^BEsorrrdkjRqIoaeRxzFBnaKPf2Js0iXJJFaJ2Y7MtCptniGNTYI7Xfxw-dQAE7NCmBxtBbVrbOviokPE6MbQLg$''',
+]
+
+[[allowlists]]
+description = "Credential type names, as text (ECO_RISAI_<event>) or as the ledger's hex (45434F5F = ECO_)"
+regexTarget = "secret"
+regexes = ['''^ECO_[A-Z]+_[A-Za-z0-9-]+$''', '''^45434F5F[0-9A-F]+$''']
+
+[[allowlists]]
+description = "Example Web Push `auth` value in the OpenAPI document"
+condition = "AND"
+paths = ['''(^|/)routes/api/openapi\.json\.ts$''']
+regexTarget = "match"
+regexes = ['''^auth: 'Zl8ap0csTgMNT1FuHcKpvQ'$''']

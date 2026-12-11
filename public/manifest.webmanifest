@@ -1,0 +1,68 @@
+{
+  "id": "/",
+  "name": "xrpeco",
+  "short_name": "xrpeco",
+  "description": "安全に託し、台帳で確かめ、直接届ける。公開台帳で検証できる災害支援と圏外決済。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#fdfbf7",
+  "theme_color": "#fdfbf7",
+  "lang": "ja",
+  "categories": ["finance", "utilities"],
+  "launch_handler": { "client_mode": ["navigate-existing", "auto"] },
+  "share_target": {
+    "action": "/pay",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": { "text": "to" }
+  },
+  "shortcuts": [
+    { "name": "安否確認", "short_name": "安否", "url": "/anpi" },
+    { "name": "避難所の地図", "short_name": "避難所", "url": "/map" },
+    { "name": "払う", "short_name": "払う", "url": "/pay" },
+    { "name": "防災速報", "short_name": "速報", "url": "/news" },
+    { "name": "受け取る", "short_name": "受け取る", "url": "/receive" },
+    { "name": "まとめて寄付", "short_name": "寄付", "url": "/give" }
+  ],
+  "icons": [
+    { "src": "pwa-64x64.png", "sizes": "64x64", "type": "image/png" },
+    { "src": "pwa-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "pwa-512x512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "maskable-icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "maskable-icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-monochrome.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "monochrome"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-narrow.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "ホーム画面"
+    },
+    {
+      "src": "screenshot-wide.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "ホーム画面と募金箱"
+    }
+  ]
+}

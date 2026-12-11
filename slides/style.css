@@ -1,0 +1,662 @@
+/* xrpeco slide deck design system
+ * Palette from src/App.css & DESIGN.md: warm washi paper, deep sumi ink, and one consistent colour per judged layer.
+ * Minimum text size is >= 1rem (16px on Slidev's 980x552 canvas). One unified card style across the entire deck. */
+:root {
+  --washi: oklch(99.2% 0.004 85);
+  --washi-deep: oklch(95.4% 0.011 85);
+  --surface: #ffffff;
+  --sumi: oklch(19% 0.028 265);
+  --sumi-soft: oklch(34% 0.022 265);
+  --border: oklch(82% 0.025 80);
+  --rule: oklch(78% 0.045 80);
+
+  /* Four judged layers — darkened slightly for strong WCAG AA/AAA contrast on white cards */
+  --aotake: oklch(40% 0.1 190);
+  --ai: oklch(38% 0.14 265);
+  --kin: oklch(45% 0.13 62);
+  --shu: oklch(47% 0.19 32);
+
+  --eco-l1: var(--aotake); /* Layer 1: Verified eligibility */
+  --eco-l2: var(--ai); /* Layer 2: Programmable disbursement */
+  --eco-l3: var(--kin); /* Layer 3: Layered donor flows */
+  --eco-l4: var(--shu); /* Layer 4: Expiry and reversion */
+
+  --serif:
+    'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', 'Iowan Old Style', Georgia,
+    serif;
+  --sans:
+    'Hiragino Sans', 'Yu Gothic', YuGothic, 'Noto Sans JP', -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+/* Base slide sheet: subtle washi paper with thin border and vermilion corner marks */
+.slidev-layout {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem 2.75rem 3.25rem;
+  color: var(--sumi);
+  font-family: var(--sans);
+  font-size: 1.0625rem; /* 17px base */
+  line-height: 1.48;
+  background:
+    radial-gradient(ellipse at 10% 8%, oklch(90% 0.045 80 / 0.35), transparent 52%),
+    radial-gradient(ellipse at 92% 92%, oklch(84% 0.045 190 / 0.16), transparent 48%),
+    var(--washi-deep);
+}
+
+.slidev-layout::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border: 1px solid var(--rule);
+  pointer-events: none;
+}
+
+.slidev-layout::after {
+  --corner: linear-gradient(var(--shu), var(--shu));
+  content: '';
+  position: absolute;
+  inset: 9px;
+  pointer-events: none;
+  background:
+    var(--corner) top left / 18px 3px no-repeat,
+    var(--corner) top left / 3px 18px no-repeat,
+    var(--corner) top right / 18px 3px no-repeat,
+    var(--corner) top right / 3px 18px no-repeat,
+    var(--corner) bottom left / 18px 3px no-repeat,
+    var(--corner) bottom left / 3px 18px no-repeat,
+    var(--corner) bottom right / 18px 3px no-repeat,
+    var(--corner) bottom right / 3px 18px no-repeat;
+}
+
+/* Vertical centering of the main slide content below the header */
+.slidev-layout > .body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+/* Header: numbered seal + section label + one-sentence headline */
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.25rem;
+  color: var(--shu);
+  font-size: 1rem; /* 16px */
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  opacity: 1;
+}
+
+.seal {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1.5px solid var(--shu);
+  border-radius: 3px;
+  background: oklch(47% 0.19 32 / 0.09);
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  transform: rotate(-3deg);
+}
+
+.slidev-layout h1,
+.slidev-layout h2 {
+  color: var(--sumi);
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+
+.slidev-layout h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.95rem; /* 31.2px */
+  line-height: 1.22;
+}
+
+.slidev-layout h2 em {
+  color: var(--shu);
+  font-style: normal;
+}
+
+.slidev-layout p {
+  margin: 0;
+}
+
+.slidev-layout code {
+  padding: 0.05em 0.32em;
+  border-radius: 4px;
+  background: oklch(20% 0.03 265 / 0.08);
+  color: var(--sumi);
+  font-family: var(--mono);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Layer colour modifiers */
+.l1 {
+  --c: var(--eco-l1);
+}
+.l2 {
+  --c: var(--eco-l2);
+}
+.l3 {
+  --c: var(--eco-l3);
+}
+.l4 {
+  --c: var(--eco-l4);
+}
+.ln {
+  --c: var(--sumi-soft);
+}
+
+/* Layer pill badges (used on proof slides and diagrams) */
+.tag {
+  display: inline-block;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in oklch, var(--c, var(--ai)) 13%, white);
+  color: var(--c, var(--ai));
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  vertical-align: baseline;
+}
+
+/* Unified card system — one card style used everywhere.
+ * Scoped to .slidev-layout: a bare .grid also hits UnoCSS's `grid` utility in the presenter UI and squeezes it. */
+.slidev-layout .grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.grid.two {
+  --cols: 2;
+}
+
+.grid.layers {
+  gap: 0.7rem;
+}
+
+.grid.layers .card {
+  padding: 0.62rem 0.95rem 0.68rem;
+  gap: 0.16rem;
+}
+
+.grid.layers .card .p {
+  padding-top: 0.34rem;
+  letter-spacing: -0.02em;
+}
+
+.grid.four {
+  --cols: 4;
+}
+
+/* 3 cards on top row, 2 wider cards on bottom row (for 5 roles) */
+.grid.five {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+.grid.five > .card:nth-child(-n + 3) {
+  grid-column: span 2;
+}
+.grid.five > .card:nth-child(n + 4) {
+  grid-column: span 3;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding: 0.78rem 1rem 0.84rem;
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--c, var(--ai));
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 4px 14px oklch(19% 0.028 265 / 0.07);
+  color: var(--sumi);
+  font-size: 1.02rem; /* 16.3px */
+  line-height: 1.42;
+}
+
+.card.compact {
+  padding: 0.52rem 0.9rem 0.56rem;
+  gap: 0.14rem;
+}
+
+.card .k {
+  color: var(--c, var(--ai));
+  font-size: 1rem; /* 16px */
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.25;
+}
+
+.card .t {
+  color: var(--sumi);
+  font-family: var(--serif);
+  font-size: 1.38rem; /* 22px */
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.card.compact .t {
+  font-size: 1.18rem; /* 18.9px */
+}
+
+.card .p {
+  margin-top: auto;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--border);
+  color: var(--sumi-soft);
+  font-family: var(--mono);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.card ul {
+  margin: 0.2rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.card li {
+  margin: 0.28rem 0;
+  font-size: 1rem; /* 16px */
+  line-height: 1.4;
+}
+
+.card li:first-child {
+  margin-top: 0;
+}
+
+.card li:last-child {
+  margin-bottom: 0;
+}
+
+.card .n {
+  position: absolute;
+  top: 0.45rem;
+  right: 0.85rem;
+  color: var(--c, var(--ai));
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.2;
+}
+
+/* Highlighted callout strip (uses same card surface & border system) */
+.callout {
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--c, var(--kin));
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 3px 10px oklch(19% 0.028 265 / 0.05);
+  color: var(--sumi);
+  font-size: 1.02rem; /* 16.3px */
+  line-height: 1.42;
+}
+
+/* Two-column split */
+.split {
+  display: grid;
+  grid-template-columns: var(--left, 1fr) var(--right, 1fr);
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.split.top {
+  align-items: start;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.52rem;
+}
+
+/* Cover & Closing */
+.cover-grid {
+  position: absolute;
+  inset: 2rem 2.75rem 2.2rem;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: 1.8rem;
+}
+
+.closing-grid {
+  display: grid;
+  grid-template-columns: 1.32fr 0.68fr;
+  align-items: center;
+  gap: 1.6rem;
+  flex: 1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.brand img {
+  width: 4.2rem;
+  height: 4.2rem;
+}
+
+.slidev-layout h1 {
+  margin: 0;
+  font-size: 4.1rem;
+  line-height: 1;
+}
+
+.tagline {
+  margin: 1.15rem 0 0.8rem !important;
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.tagline em {
+  color: var(--shu);
+  font-style: normal;
+}
+
+.rule {
+  width: 8.5rem;
+  height: 3px;
+  margin: 0.85rem 0;
+  background: linear-gradient(90deg, var(--shu), var(--kin), transparent);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.85rem 0;
+}
+
+.chips span {
+  padding: 0.25rem 0.85rem;
+  border: 1.5px solid var(--ai);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ai);
+  font-size: 1rem; /* 16px */
+  font-weight: 700;
+}
+
+.meta {
+  color: var(--sumi-soft);
+  font-size: 1rem; /* 16px */
+  line-height: 1.45;
+}
+
+/* Screenshots */
+.shot {
+  margin: 0;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow:
+    0 2px 6px oklch(19% 0.028 265 / 0.1),
+    0 12px 28px oklch(19% 0.028 265 / 0.12);
+}
+
+.shot figcaption {
+  margin-top: 0.45rem;
+  color: var(--sumi);
+  font-size: 1rem; /* 16px */
+  line-height: 1.38;
+}
+
+/* Big stat numbers */
+.stat {
+  color: var(--c, var(--ai));
+  font-family: var(--serif);
+  font-size: 2.65rem;
+  font-weight: 700;
+  line-height: 1.08;
+  margin-bottom: 0.2rem;
+}
+
+.stat small {
+  font-size: 1.15rem;
+}
+
+/* Entry QR card */
+.qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-top: 5px solid var(--shu);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px oklch(19% 0.028 265 / 0.12);
+  font-family: var(--mono);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  text-align: center;
+}
+
+.qr img {
+  width: 13.5rem;
+  height: 13.5rem;
+}
+
+/* Link rows on closing slide */
+.link-row {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0.95rem;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--c, var(--ai));
+  border-radius: 8px;
+  background: var(--surface);
+  font-size: 1rem; /* 16px */
+  line-height: 1.35;
+}
+
+.link-row b {
+  color: var(--c, var(--ai));
+  font-weight: 700;
+}
+
+.link-row span {
+  font-family: var(--mono);
+  font-size: 1rem;
+  word-break: break-all;
+}
+
+/* Live-demo links: open the real page in a new tab during the pitch (layouts-base dashes every <a>) */
+.slidev-layout a.link-row {
+  border-style: solid;
+  border-color: var(--border);
+  border-left-color: var(--c, var(--ai));
+  color: inherit;
+}
+
+.go-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.slidev-layout a.go {
+  display: inline-block;
+  line-height: 1.2;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--ai);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ai);
+  font-family: var(--mono);
+  font-size: 1rem;
+}
+
+/* Role list items inside the 3+2 cards */
+.role-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.2rem;
+}
+
+.role-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.3rem 0.5rem;
+  font-size: 1rem; /* 16px */
+  line-height: 1.32;
+}
+
+.role-item code {
+  font-size: 1rem;
+}
+
+/* Horizontal money-flow SVG diagram (1 SVG unit = 1 CSS px on 892px wide body) */
+.flow {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--sans);
+}
+
+.flow .box {
+  fill: var(--surface);
+  stroke-width: 2.5;
+}
+
+.flow .box-hold {
+  fill: oklch(38% 0.14 265 / 0.1);
+  stroke-width: 2.8;
+}
+
+.flow .edge {
+  fill: none;
+  stroke-width: 2.4;
+}
+
+.flow text {
+  fill: var(--sumi);
+}
+
+.flow .b-title {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.flow .b-sub {
+  font-size: 16px;
+  fill: var(--sumi-soft);
+}
+
+.flow .e-label {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.flow .s0 {
+  stroke: var(--sumi-soft);
+}
+.flow .f0 {
+  fill: var(--sumi-soft);
+}
+.flow .s1 {
+  stroke: var(--eco-l1);
+}
+.flow .f1 {
+  fill: var(--eco-l1);
+}
+.flow .s2 {
+  stroke: var(--eco-l2);
+}
+.flow .f2 {
+  fill: var(--eco-l2);
+}
+.flow .s3 {
+  stroke: var(--eco-l3);
+}
+.flow .f3 {
+  fill: var(--eco-l3);
+}
+.flow .s4 {
+  stroke: var(--eco-l4);
+}
+.flow .f4 {
+  fill: var(--eco-l4);
+}
+
+/* Every slide's corner QR to /join (slide-top.vue): small enough to stay off the content, on white so it scans. */
+.corner-qr {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 10;
+  width: 4.25rem;
+  height: 4.25rem;
+  padding: 0.25rem;
+  border-radius: 0.4rem;
+  background: #fff;
+  box-shadow: 0 1px 4px oklch(20% 0.02 80 / 0.18);
+}
+
+/* Page foot (slide-top.vue) */
+.foot {
+  position: absolute;
+  right: 2.75rem;
+  bottom: 1.05rem;
+  left: 2.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: var(--sumi-soft);
+  font-family: var(--sans);
+  font-size: 1rem; /* 16px */
+  font-weight: 600;
+  line-height: 1;
+}
+
+.foot .bar {
+  flex: 1;
+  height: 3px;
+  border-radius: 999px;
+  background: oklch(80% 0.04 80 / 0.55);
+  overflow: hidden;
+}
+
+.foot .bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--eco-l1), var(--eco-l3), var(--eco-l4));
+}

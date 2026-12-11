@@ -1,0 +1,22 @@
+{
+  "name": "xrpeco-slides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:worker": "bun install --frozen-lockfile && slidev build slides.md --base / --out dist && slidev build ja.md --base /ja/ --out dist/ja && rm -f dist/_redirects dist/ja/_redirects && cp pdf/pitch.pdf pdf/pitch-ja.pdf dist/",
+    "dev": "slidev slides.md",
+    "pdf": "slidev export slides.md --wait-until load --timeout 180000 --wait 20000 --output pdf/pitch.pdf && slidev export ja.md --wait-until load --timeout 180000 --wait 20000 --output pdf/pitch-ja.pdf"
+  },
+  "dependencies": {
+    "hono": "4.13.23"
+  },
+  "devDependencies": {
+    "@slidev/cli": "53.2.1",
+    "@slidev/theme-default": "0.25.0",
+    "playwright-chromium": "1.65.2"
+  },
+  "overrides": {
+    "dompurify": "^3.5.1",
+    "image-size": "^2.2.0"
+  }
+}

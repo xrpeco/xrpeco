@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" lang="ja">
+  <title>長期（随時）</title>
+  <subtitle>JMAXML publishing feed</subtitle>
+  <updated>2026-11-21T22:05:09+09:00</updated>
+  <id>https://www.data.jma.go.jp/developer/xml/feed/extra.xml#long_1795266309</id>
+  <link rel="related" href="https://www.jma.go.jp/"/>
+  <link rel="self" href="https://www.data.jma.go.jp/developer/xml/feed/extra.xml"/>
+  <link rel="hub" href="http://alert-hub.appspot.com/"/>
+  <rights type="html"><![CDATA[
+<a href="https://www.jma.go.jp/jma/kishou/info/coment.html">利用規約</a>,
+<a href="https://www.jma.go.jp/jma/en/copyright.html">Terms of Use</a>
+]]></rights>
+    <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121104236_0_VPWW53_150000.xml</id>
+    <updated>2026-11-21T10:42:35Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121104236_0_VPWW53_150000.xml"/>
+    <content type="text">【新潟県気象警報・注意報】〈危険警報（土砂災害）〉中越、上越では、土砂災害に厳重に警戒してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121124517_0_VPWW53_460040.xml</id>
+    <updated>2026-11-21T12:45:16Z</updated>
+    <author>
+      <name>名瀬測候所</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121124517_0_VPWW53_460040.xml"/>
+    <content type="text">【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、高波や落雷と、空気の乾燥した状態が続くため火の取り扱いに注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象特別警報・警報・注意報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121130454_0_VPWW53_474000.xml</id>
+    <updated>2026-11-21T13:04:54Z</updated>
+    <author>
+      <name>石垣島地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121130454_0_VPWW53_474000.xml"/>
+    <content type="text">【八重山地方気象警報・注意報】注意報を解除します。</content>
+  </entry>
+  <entry>
+    <title>土砂災害警戒情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121104241_0_VXWW50_150000.xml</id>
+    <updated>2026-11-21T10:42:39Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121104241_0_VXWW50_150000.xml"/>
+    <content type="text">【新潟県レベル４土砂災害危険警報】＜レベル４土砂災害危険警報の補足情報＞
+レベル４土砂災害危険警報が発表されている地域では、崖の近くや谷の出口など土砂災害警戒区域等にお住まいの方は、市町村から発令される避難指示などの情報に留意し、少しでも安全な場所への速やかな避難を心がけてください。</content>
+  </entry>
+  <entry>
+    <title>竜巻注意情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121063305_0_VPHW50_170000.xml</id>
+    <updated>2026-11-21T06:33:00Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121063305_0_VPHW50_170000.xml"/>
+    <content type="text">【石川県気象防災速報（竜巻注意）】能登は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。</content>
+  </entry>
+  <entry>
+    <title>竜巻注意情報（目撃情報付き）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121063306_0_VPHW51_170000.xml</id>
+    <updated>2026-11-21T06:33:00Z</updated>
+    <author>
+      <name>気象庁</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121063306_0_VPHW51_170000.xml"/>
+    <content type="text">【石川県気象防災速報（竜巻注意）】能登は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。</content>
+  </entry>
+  <entry>
+    <title>気象警報・注意報（Ｒ０６）（大雨）</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261120230920_0_VPWW55_150000.xml</id>
+    <updated>2026-11-20T23:09:20Z</updated>
+    <author>
+      <name>新潟地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261120230920_0_VPWW55_150000.xml"/>
+    <content type="text">【新潟県大雨警報・注意報】下越、中越、上越では、低い土地の浸水や河川の増水に注意してください。</content>
+  </entry>
+  <entry>
+    <title>府県気象解説情報</title>
+    <id>https://www.data.jma.go.jp/developer/xml/data/20261121075927_0_VPFJ51_180000.xml</id>
+    <updated>2026-11-21T07:59:27Z</updated>
+    <author>
+      <name>福井地方気象台</name>
+    </author>
+    <link type="application/xml" href="https://www.data.jma.go.jp/developer/xml/data/20261121075927_0_VPFJ51_180000.xml"/>
+    <content type="text">【福井県気象解説情報（大雨・落雷・突風）】嶺北では、２２日夜遅くにかけて土砂災害に注意・警戒してください。また、福井県では、２２日夜遅くにかけて落雷や竜巻などの激しい突風、降ひょう、急な強い雨に注意してください。</content>
+  </entry>
+</feed>

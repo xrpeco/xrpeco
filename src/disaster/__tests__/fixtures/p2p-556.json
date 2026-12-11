@@ -1,0 +1,43 @@
+[
+  {
+    "areas": [
+      {
+        "arrivalTime": "2026/11/19 02:22:28",
+        "kindCode": "19",
+        "name": "熊本県天草・芦北",
+        "pref": "熊本",
+        "scaleFrom": 45,
+        "scaleTo": 99
+      },
+      {
+        "arrivalTime": "2026/11/19 02:22:28",
+        "kindCode": "19",
+        "name": "鹿児島県薩摩",
+        "pref": "鹿児島",
+        "scaleFrom": 45,
+        "scaleTo": 99
+      }
+    ],
+    "cancelled": false,
+    "code": 556,
+    "earthquake": {
+      "arrivalTime": "2026/11/19 02:22:25",
+      "condition": "仮定震源要素",
+      "hypocenter": {
+        "depth": 10,
+        "latitude": 32.3,
+        "longitude": 130.5,
+        "magnitude": 1,
+        "name": "熊本県天草・芦北地方",
+        "reduceName": "熊本県"
+      },
+      "originTime": "2026/11/19 02:22:24"
+    },
+    "issue": {
+      "eventId": "20261119022225",
+      "serial": "1",
+      "time": "2026/11/19 02:22:30"
+    },
+    "time": "2026/11/19 02:22:30.208"
+  }
+]

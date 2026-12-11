@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "xrpeco": {
+      "type": "http",
+      "url": "https://xrp.eco/mcp"
+    },
+    "xrpl-docs": {
+      "type": "http",
+      "url": "https://mcp.xrpledger.ai"
+    }
+  }
+}

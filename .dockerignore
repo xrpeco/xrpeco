@@ -1,0 +1,33 @@
+# What .gitignore keeps out, so an image built here matches one built from a fresh clone, and no secret or local
+# state (.env, .dev.vars, .void, Cloudflare ids) reaches a layer.
+**/node_modules
+**/.DS_Store
+.git
+.jj
+.jjconflict-*
+.void
+.void-wrangler.jsonc
+.env
+.env.*
+.dev.vars*
+.alchemy
+.cloudflare
+.wrangler
+.fate
+.vitest
+.vite-hooks/_
+.claude
+.yomiyasu
+coverage
+dist
+slides/dist
+src/translations
+source_strings.json
+.enum_manifest.json
+tsconfig.tsbuildinfo
+vite.config.ts.timestamp-*
+public/art
+tmp
+tools/demo/out
+graphify-out
+skills/system

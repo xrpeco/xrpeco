@@ -1,0 +1,1 @@
+ALTER TABLE `push_subscription` ADD `alerts` integer DEFAULT true NOT NULL;

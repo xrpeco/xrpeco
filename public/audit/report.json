@@ -1,0 +1,1162 @@
+{
+  "boxes": [
+    {
+      "account": "rNHA7ZhhhXLamPe7KuJD7TFPsocR2MVPB1",
+      "api": {
+        "donors": 1,
+        "paidOutXrp": "0",
+        "receivedXrp": "1"
+      },
+      "id": "60794338-72c6-4e6e-bab6-162f9303c758",
+      "ledger": {
+        "donors": 1,
+        "paidOutXrp": "0",
+        "receivedXrp": "1"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rGSLiV43Q6ByzmiXdzRj3pj6HRssCWxnxx",
+      "api": {
+        "donors": 1,
+        "paidOutXrp": "5",
+        "receivedXrp": "10"
+      },
+      "id": "76e31b07-9ad0-4267-92ae-daf081ff79d2",
+      "ledger": {
+        "donors": 1,
+        "paidOutXrp": "5",
+        "receivedXrp": "10"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "r3u1T1s7sT7EAFBkuYGBJPEAPUyUjhyTLM",
+      "api": {
+        "donors": 3,
+        "paidOutXrp": "0",
+        "receivedXrp": "6"
+      },
+      "id": "miyagi-shelter",
+      "ledger": {
+        "donors": 3,
+        "paidOutXrp": "0",
+        "receivedXrp": "6"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rKvxFjT93QPKiTQM8imnpX2dEo1k8ov8GL",
+      "api": {
+        "donors": 2,
+        "paidOutXrp": "0",
+        "receivedXrp": "17"
+      },
+      "id": "niigata-kerosene",
+      "ledger": {
+        "donors": 2,
+        "paidOutXrp": "0",
+        "receivedXrp": "17"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rHMHeuF2XRiMFyHjp8T1DV8efxvQaMGxZW",
+      "api": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "id": "noto-water",
+      "ledger": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rNSC3qPXpFLbdpJcjSznge66oemPTkH1wH",
+      "api": {
+        "donors": 3,
+        "paidOutXrp": "18",
+        "receivedXrp": "20"
+      },
+      "id": "amakusa-meals",
+      "ledger": {
+        "donors": 3,
+        "paidOutXrp": "18",
+        "receivedXrp": "20"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rL3HpX26RX9Nr9TidkSm8UW6R9DuBRXyDG",
+      "api": {
+        "donors": 1,
+        "paidOutXrp": "0",
+        "receivedXrp": "5"
+      },
+      "id": "hokkaido-winter",
+      "ledger": {
+        "donors": 1,
+        "paidOutXrp": "0",
+        "receivedXrp": "5"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rn4kV7SQv8jGhTTeu8yiKv3FgJs3r6eufs",
+      "api": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "id": "shizuoka-sonae",
+      "ledger": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "r48JjHABxgGXJTfFfNkxQtwebrFaNGE2RB",
+      "api": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "id": "niigata-sonae",
+      "ledger": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rBap2yJLRak5NUXx3ESKZP49KpPCAiz8cY",
+      "api": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "id": "kumamoto-sonae",
+      "ledger": {
+        "donors": 0,
+        "paidOutXrp": "0",
+        "receivedXrp": "0"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "rGPuzpk7RTKwLppUqgbXHhBw2nEYEmRYz3",
+      "api": {
+        "donors": 2,
+        "paidOutXrp": "10",
+        "receivedXrp": "15.5"
+      },
+      "id": "osaka-foodbank",
+      "ledger": {
+        "donors": 2,
+        "paidOutXrp": "10",
+        "receivedXrp": "15.5"
+      },
+      "status": "checked"
+    },
+    {
+      "account": "r9fdQavSzwFaBxqeEDsXEYfo3yX9WcrvQD",
+      "api": {
+        "donors": 2,
+        "paidOutXrp": "0",
+        "receivedXrp": "6.5"
+      },
+      "id": "tokyo-kodomo",
+      "ledger": {
+        "donors": 2,
+        "paidOutXrp": "0",
+        "receivedXrp": "6.5"
+      },
+      "status": "checked"
+    }
+  ],
+  "diverged": [],
+  "generatedAt": "2026-12-10T17:11:00.988Z",
+  "mismatches": [],
+  "network": "xrpl:testnet",
+  "relief": {
+    "grants": 74,
+    "rules": [
+      {
+        "failed": [],
+        "id": "A18AB8734E15DB4B420D81CC76621EF2A1A00E6751C41A490D3C1B8ED32BFC82",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "DE7D32885F139492D8A16497576FE5D15E37F138A73F8B452A8DE9B1F963D986",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "5978C702A053F2F9FF1840A0A67D6353B4B6A7E4674F644E7CDBAEDEDE272379",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "D50919D2F05EC60CFD63125789BE7409F4D3528F359B875755B9937B89576D2D",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "47E3E9EDBD5EAB6A9B59F6E3FC3BC9CC60FB6F1E0C2395A7CF69E111612CF78F",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "DFB40ABDCF26807049F0DE0A39B898DC82F8B25706649A7EACF1134B99C0E79A",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "3DA75A3B302784B2390B16EE8CCFEF0BB231EE48D9E29987DA415E59127B48D2",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "BD5BB930876A373B64D063E5F90218EC31D61D6A3AC748D48922B1CE1F177A6F",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "FBD8AA2D2106716C16234D27D45F27476C22CFB4E313F00AD7495E35645A0915",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "85300C6A54C937E9B1045DA2809B4B781CEC828BF78FAD70A5CD04BBB6F54DCB",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "19E2664B58758C2A5FBEAB5D5F7E73330A91205DD495D253C05A5604986C7C4C",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "9017E86216746667641B8F0A39EA181A7CF7C1388E04A60969913C339372DEFD",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "595C7483C52A580BF2A7EC3410CC1C11940C6F407E4DDE34F69347CDCF79ABA4",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "4D5489CEDDF01C3285999A7E48F684E159D1FBC4B69A271ABFC3C7698680CE02",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "B8770F6B000270A7BADDB09F611404277FCAD60456E3FD8FEA49831D9E44EBA0",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "7F8EF93D4F36C00005DBF3B7E45F6D66EC34C83C74CF8B94B314E6D0D84CF26F",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "57126CDBFAC7744C56BD73ECB3387595E9D962DDA26D39699C601597B0E20E77",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "46303D894687B4F98D13251D415DB23B85D2F4484E2B6C5D26CCD6EE230C8E29",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "0A954677951282A2F1E99EEF71301891B5597B57A3D1931EAF7E202CEAB02067",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "2D29315772AB341B66210F28C6E5027269870CCCB63F386C45B83F248726AE74",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "29309FBE06CDEED64B09C6DCE3C9FBBD093406F6521E43F34FCF94C3950DD531",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "6A9B8CFA4437D544CF70F6EDEAF9F11BF2AD2B1AA88144170EDAA804058CF0D2",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "B5303EAFF17248D23547CB662C2248849222C1F6E73ADBD2D794F9652AA41677",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "06B4CDFAAE6FD7ADAD5236BD0522A098295829891DD2304DBD560166338890C5",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "779720E07B6FD57E7A647320350C01004A848A746E43CA4B6A80FA134F32187E",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "4A11CE54A8C8610F9BE5A7AD336DEAE53F81860C4140ED20C6503BCA7CE9CAEE",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "96EE87CE0AE58A77DB51589400E09C9E0551795F1AA1B18114817AFDE3865F70",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "6DB5481620008472A95492F65FFC97412ECA1A9CEA3E54B64F2FEC71374E1E75",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "DCF682D2230CB0FC7A8E5C4FF521A52C4BBB296C32BB8E425291ADF57BFBCE87",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "A32EB8CDF6870ED2C665F42DCC617E6FAB8146E17EC9EA60D05A7BF7D2FE3948",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "8D814C12AB36394A9627041B60D5EF45F61D129B7076BE5A7EFCC475BF1B4106",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "07ABBC9D736C1BFF633DE8B3D6F09FD8E6A3B6FFDFEE060415EE7E8F140502D7",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "EB7294CD3BB07E0B0C3C114E0B8BF6B689F624095618E3AEF70694A3A34D55E5",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "00922293F84E89BF3189B86D45D691E9D9DF45F96E0EF97D115675500D9E8865",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "D4129B0CB92684A402C6E25D7E05767E44B47D25C8BC792EB81F689D5357458F",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "6E6276E7A9789A1E386A68D525B6E4DAE01D5118A9967B7DF5E40DD4FD2C33AF",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "DE00DE21C370FFBEE86CB33E1DCEB0B1F5708E8BD3EC324EA5042766485A474C",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "DA593D9A7EBD4EBD454A649B45784F6095006070AA777E80C76C3F0572DB1754",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "DB19E71E2E08DF71ED50A956234894D72EB5A0672828CD6AB2D9BD04F0303729",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "8DB3C6B1C03CF608914A376FC422D087C6918DAEBDD0A2F7D9BC400229E027A7",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "331681EB2E48D25009E996B62276E9DD479420BAFE72CFBDFE2BC5B9172E9F10",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "1860DB35317E4830767AA62884FF4AF2C6D36FD17EE7E7B4319486B6FEC511E1",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "3E4A79BD6362802B3691383B4B3D354E101868A9E6892A11E20FC8D1F6302CEF",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "0EE021B05AE0484731489B74544248515F2782B19F463B7295DBA7D2210627FC",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "43AF94BB31B144852B084A07A33690B84698015F297AFEF600F9254B988E8E4E",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "0E53FE4B74B30311BDE735124566E081902D6B692634A34E5B5D5500970D3ABB",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "195B7D44626C92C284B015EB97540F5C10571F6F70871C9B32497EA8B408F34C",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "9BF88DAF59C83B1D9627A33E90834CA8E0DF760271B08995BAC740181A775E44",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "6F5C7980B16E550B9413FC5202F2A1F3AE8C72C0D03FACBA2F178C74C88952AD",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "6FC31B4D2CD8C39F860CBAB0387FA47220796504C265AECB21017CB6228FE8F4",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "0FBAFB96A00AAFF1FD2995821CC3123DB68428641A793540608302F7D21AB580",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "E0F911B9D15AA3BF515CCD737D9718D4361000EC0B04538A2AE591684A4BAACF",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "BEF0A06CC5347EC4E4F1AA37216C9328E49F030199021DDDCE13FF4DE1BCEE96",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "FF77CE2E0372FD8152BA2D37B8E0FA95A356ADF6642C44D2A14189A872210882",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "F1DF7CDCB2C3498FC2D912AD203FB0E8E44B197A3750733B887FF88AA3F3EFF5",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "31D2FCC2846125194E954E7678F24ADB96DE66915218D25C0CEB677D0C6B4561",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "77EA90D41DF8ACF7539B47F3CA69F327E18D7128455670BD0C2E487A2F23DF1A",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "C15A45B50E2837F83730219558A8E903DF0336B2EC10FEFCE1C1ECF48490C30B",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "38B9955F2E892A52A0243BED2AF31D81C3F604D5FE61AEF467304A5E27C66F87",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "55B8A998FC81D14F802C7453A56CFCABDC935A57139EBA49A0E1E8C4C5779B6D",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "9AB132A263202AF410807D9F95B3630012794980915CD594F1481B9810FC7E92",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "89A9D5AB8CD047EAE02F349F4DEA5B82A7A66E860337549DBB31C5B7D5E66567",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "D5E246D12466CEB5D63EC197959140F34FEA05C0B4BD7F8FDC995A328323E302",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "1271CE32EFA5D2D4D7656BCEC944EC48E05E617E77D622E28422D83A268A205A",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "A15D02B1CD4D608148DC9BBB05C6F713C0F317759FE02FDBF9E7AE22A41B7E63",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "00AE191B4791D05A297F8A2C2F309699E86A1138F8861B61259349B6B736A9E2",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "5AE2F1E29A5E3E6CB162C256550C0843FD6037700D6F6268617F46A0A3866D83",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "4A090832F1E5F26CFFCFD7187D13200E60E0CA5C121FC6AB9DC2B7FB7405E29D",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "FDC8EC1E8F905168E79D14F3808350BDF432CA0A073B197F6A585FD437A61F89",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "D986BAE9DC860F8317F73741B0D93A714D2F4F5CF8CEB63C61D475D13F7AAD7E",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "AA5219469D22EF3540498E3F0D624DF32C27B31C5379B7078A44E8D2F72DFCDC",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "92FD08008E784B87892B1790BB3662BDCC7F99B333896F48EDA83F3AC11AD2AC",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "7469AA0A6E095B93A8522953E8B520DA9C592223D17EC66A74F9A7EF3DC5859F",
+        "verdict": "PASS"
+      },
+      {
+        "failed": [],
+        "id": "3FB43F17E3FDA71930E1D5E4650542F438E00111CA90F3775E791A30ED4EFD43",
+        "verdict": "PASS"
+      }
+    ]
+  },
+  "reports": [
+    {
+      "campaignId": "niigata-kerosene",
+      "id": "niigata-kerosene-1",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "noto-water",
+      "id": "noto-water-1",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "amakusa-meals",
+      "id": "amakusa-meals-3",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "amakusa-meals",
+      "id": "amakusa-meals-2",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "amakusa-meals",
+      "id": "amakusa-meals-1",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "niigata-sonae",
+      "id": "niigata-sonae-1",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "osaka-foodbank",
+      "id": "osaka-foodbank-2",
+      "signature": "checked"
+    },
+    {
+      "campaignId": "osaka-foodbank",
+      "id": "osaka-foodbank-1",
+      "signature": "checked"
+    }
+  ],
+  "url": "https://xrp.eco",
+  "verdict": "CLEAN",
+  "oracle": {
+    "attestationRead": true,
+    "attestationSha256": "1c070dda08061a4a4c428f282bd2f846d2b874bc03e520a14d3ee30eb7d089a4",
+    "diverged": [],
+    "disagreeingWards": [],
+    "grants": [
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act - / Support Act 2",
+          "tally": "Relief Act - / Support Act 2",
+          "zone": "edogawa-hirai"
+        },
+        "failed": [],
+        "id": "A18AB8734E15DB4B420D81CC76621EF2A1A00E6751C41A490D3C1B8ED32BFC82",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act - / Support Act 2",
+          "tally": "Relief Act - / Support Act 2",
+          "zone": "edogawa-hirai"
+        },
+        "failed": [],
+        "id": "DE7D32885F139492D8A16497576FE5D15E37F138A73F8B452A8DE9B1F963D986",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "5978C702A053F2F9FF1840A0A67D6353B4B6A7E4674F644E7CDBAEDEDE272379",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "D50919D2F05EC60CFD63125789BE7409F4D3528F359B875755B9937B89576D2D",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "47E3E9EDBD5EAB6A9B59F6E3FC3BC9CC60FB6F1E0C2395A7CF69E111612CF78F",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "DFB40ABDCF26807049F0DE0A39B898DC82F8B25706649A7EACF1134B99C0E79A",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "3DA75A3B302784B2390B16EE8CCFEF0BB231EE48D9E29987DA415E59127B48D2",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "BD5BB930876A373B64D063E5F90218EC31D61D6A3AC748D48922B1CE1F177A6F",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "FBD8AA2D2106716C16234D27D45F27476C22CFB4E313F00AD7495E35645A0915",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "85300C6A54C937E9B1045DA2809B4B781CEC828BF78FAD70A5CD04BBB6F54DCB",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "19E2664B58758C2A5FBEAB5D5F7E73330A91205DD495D253C05A5604986C7C4C",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "9017E86216746667641B8F0A39EA181A7CF7C1388E04A60969913C339372DEFD",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "595C7483C52A580BF2A7EC3410CC1C11940C6F407E4DDE34F69347CDCF79ABA4",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "4D5489CEDDF01C3285999A7E48F684E159D1FBC4B69A271ABFC3C7698680CE02",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "B8770F6B000270A7BADDB09F611404277FCAD60456E3FD8FEA49831D9E44EBA0",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "7F8EF93D4F36C00005DBF3B7E45F6D66EC34C83C74CF8B94B314E6D0D84CF26F",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "57126CDBFAC7744C56BD73ECB3387595E9D962DDA26D39699C601597B0E20E77",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "46303D894687B4F98D13251D415DB23B85D2F4484E2B6C5D26CCD6EE230C8E29",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "0A954677951282A2F1E99EEF71301891B5597B57A3D1931EAF7E202CEAB02067",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "2D29315772AB341B66210F28C6E5027269870CCCB63F386C45B83F248726AE74",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "29309FBE06CDEED64B09C6DCE3C9FBBD093406F6521E43F34FCF94C3950DD531",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "6A9B8CFA4437D544CF70F6EDEAF9F11BF2AD2B1AA88144170EDAA804058CF0D2",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "B5303EAFF17248D23547CB662C2248849222C1F6E73ADBD2D794F9652AA41677",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "06B4CDFAAE6FD7ADAD5236BD0522A098295829891DD2304DBD560166338890C5",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "779720E07B6FD57E7A647320350C01004A848A746E43CA4B6A80FA134F32187E",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": {
+          "agrees": true,
+          "ai": "Relief Act 1 / Support Act 1",
+          "tally": "Relief Act 1 / Support Act 1",
+          "zone": "sumida-kyojima"
+        },
+        "failed": [],
+        "id": "4A11CE54A8C8610F9BE5A7AD336DEAE53F81860C4140ED20C6503BCA7CE9CAEE",
+        "verdict": "PASS"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "96EE87CE0AE58A77DB51589400E09C9E0551795F1AA1B18114817AFDE3865F70",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "6DB5481620008472A95492F65FFC97412ECA1A9CEA3E54B64F2FEC71374E1E75",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "DCF682D2230CB0FC7A8E5C4FF521A52C4BBB296C32BB8E425291ADF57BFBCE87",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "A32EB8CDF6870ED2C665F42DCC617E6FAB8146E17EC9EA60D05A7BF7D2FE3948",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "8D814C12AB36394A9627041B60D5EF45F61D129B7076BE5A7EFCC475BF1B4106",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "07ABBC9D736C1BFF633DE8B3D6F09FD8E6A3B6FFDFEE060415EE7E8F140502D7",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "EB7294CD3BB07E0B0C3C114E0B8BF6B689F624095618E3AEF70694A3A34D55E5",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "00922293F84E89BF3189B86D45D691E9D9DF45F96E0EF97D115675500D9E8865",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "D4129B0CB92684A402C6E25D7E05767E44B47D25C8BC792EB81F689D5357458F",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "6E6276E7A9789A1E386A68D525B6E4DAE01D5118A9967B7DF5E40DD4FD2C33AF",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "DE00DE21C370FFBEE86CB33E1DCEB0B1F5708E8BD3EC324EA5042766485A474C",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "DA593D9A7EBD4EBD454A649B45784F6095006070AA777E80C76C3F0572DB1754",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "DB19E71E2E08DF71ED50A956234894D72EB5A0672828CD6AB2D9BD04F0303729",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "8DB3C6B1C03CF608914A376FC422D087C6918DAEBDD0A2F7D9BC400229E027A7",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "331681EB2E48D25009E996B62276E9DD479420BAFE72CFBDFE2BC5B9172E9F10",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "1860DB35317E4830767AA62884FF4AF2C6D36FD17EE7E7B4319486B6FEC511E1",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "3E4A79BD6362802B3691383B4B3D354E101868A9E6892A11E20FC8D1F6302CEF",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "0EE021B05AE0484731489B74544248515F2782B19F463B7295DBA7D2210627FC",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "43AF94BB31B144852B084A07A33690B84698015F297AFEF600F9254B988E8E4E",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "0E53FE4B74B30311BDE735124566E081902D6B692634A34E5B5D5500970D3ABB",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "195B7D44626C92C284B015EB97540F5C10571F6F70871C9B32497EA8B408F34C",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "9BF88DAF59C83B1D9627A33E90834CA8E0DF760271B08995BAC740181A775E44",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "6F5C7980B16E550B9413FC5202F2A1F3AE8C72C0D03FACBA2F178C74C88952AD",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "6FC31B4D2CD8C39F860CBAB0387FA47220796504C265AECB21017CB6228FE8F4",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "0FBAFB96A00AAFF1FD2995821CC3123DB68428641A793540608302F7D21AB580",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "E0F911B9D15AA3BF515CCD737D9718D4361000EC0B04538A2AE591684A4BAACF",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "BEF0A06CC5347EC4E4F1AA37216C9328E49F030199021DDDCE13FF4DE1BCEE96",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "FF77CE2E0372FD8152BA2D37B8E0FA95A356ADF6642C44D2A14189A872210882",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "F1DF7CDCB2C3498FC2D912AD203FB0E8E44B197A3750733B887FF88AA3F3EFF5",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "31D2FCC2846125194E954E7678F24ADB96DE66915218D25C0CEB677D0C6B4561",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "77EA90D41DF8ACF7539B47F3CA69F327E18D7128455670BD0C2E487A2F23DF1A",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "C15A45B50E2837F83730219558A8E903DF0336B2EC10FEFCE1C1ECF48490C30B",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "38B9955F2E892A52A0243BED2AF31D81C3F604D5FE61AEF467304A5E27C66F87",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "55B8A998FC81D14F802C7453A56CFCABDC935A57139EBA49A0E1E8C4C5779B6D",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "9AB132A263202AF410807D9F95B3630012794980915CD594F1481B9810FC7E92",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "89A9D5AB8CD047EAE02F349F4DEA5B82A7A66E860337549DBB31C5B7D5E66567",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "D5E246D12466CEB5D63EC197959140F34FEA05C0B4BD7F8FDC995A328323E302",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "1271CE32EFA5D2D4D7656BCEC944EC48E05E617E77D622E28422D83A268A205A",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "A15D02B1CD4D608148DC9BBB05C6F713C0F317759FE02FDBF9E7AE22A41B7E63",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "00AE191B4791D05A297F8A2C2F309699E86A1138F8861B61259349B6B736A9E2",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "5AE2F1E29A5E3E6CB162C256550C0843FD6037700D6F6268617F46A0A3866D83",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "4A090832F1E5F26CFFCFD7187D13200E60E0CA5C121FC6AB9DC2B7FB7405E29D",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "FDC8EC1E8F905168E79D14F3808350BDF432CA0A073B197F6A585FD437A61F89",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "D986BAE9DC860F8317F73741B0D93A714D2F4F5CF8CEB63C61D475D13F7AAD7E",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "AA5219469D22EF3540498E3F0D624DF32C27B31C5379B7078A44E8D2F72DFCDC",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "92FD08008E784B87892B1790BB3662BDCC7F99B333896F48EDA83F3AC11AD2AC",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "7469AA0A6E095B93A8522953E8B520DA9C592223D17EC66A74F9A7EF3DC5859F",
+        "verdict": "NOT_RECORDED"
+      },
+      {
+        "agreement": null,
+        "failed": [],
+        "id": "3FB43F17E3FDA71930E1D5E4650542F438E00111CA90F3775E791A30ED4EFD43",
+        "verdict": "NOT_RECORDED"
+      }
+    ],
+    "notRecorded": 54,
+    "passed": 20
+  },
+  "reliefComplete": true
+}

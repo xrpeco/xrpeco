@@ -1,0 +1,18 @@
+# `docker compose up`: the seeded dev server on http://localhost:5173, with no account, key or local toolchain.
+# `docker compose up --watch`: the same, and files edited on the host are copied into the container, so the page
+# reloads as you save (.dockerignore says what is left out).
+services:
+  app:
+    build: .
+    ports:
+      - '5173:5173'
+    # Optional, read from your shell: unset leaves /relief read-only.
+    environment:
+      RELIEF_DEMO_SEED: ${RELIEF_DEMO_SEED:-}
+    develop:
+      watch:
+        - action: sync
+          path: .
+          target: /app
+        - action: rebuild
+          path: bun.lock

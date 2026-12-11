@@ -1,0 +1,1 @@
+ALTER TABLE `campaign_update` ADD `proof` text;

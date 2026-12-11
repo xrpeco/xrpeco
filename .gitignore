@@ -1,0 +1,47 @@
+.alchemy/
+.cloudflare/
+.fate/
+.void/
+.void-wrangler.jsonc
+.wrangler/
+node_modules/
+coverage/
+dist/
+tsconfig.tsbuildinfo
+vite.config.ts.timestamp-*
+.enum_manifest.json
+source_strings.json
+src/translations/
+
+# dotenv environment variable files
+.env
+.env.*
+.dev.vars*
+
+# Vitest failure screenshots
+.vitest/
+
+# jj (Jujutsu) conflict work files
+.jjconflict-*/
+
+# いらすとや illustrations, downloaded by `vp run art` (not ours to license)
+public/art/
+
+tmp/
+
+# Demo recordings and renders (tools/demo/record.ts, assemble*.ts)
+tools/demo/out/
+
+# OS and local tool output
+.DS_Store
+graphify-out/
+# Zed's Antigravity agent (localharness_external) writes its built-in skills here when it starts in this folder
+/skills/system/
+
+# Only the shared MCP setting; anything else an agent writes under .claude stays local.
+!.claude/
+.claude/*
+!.claude/mcp.json
+
+# Pitch PDFs from `vp run slides:pdf`; the slides deploy copies them into its dist.
+slides/pdf/

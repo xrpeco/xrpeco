@@ -1,0 +1,1 @@
+ALTER TABLE `oracle_snapshot` ADD `quake` text;

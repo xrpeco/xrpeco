@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">xrpeco の招き猫</title>
+  <!-- zabuton -->
+  <rect x="38" y="196" width="164" height="30" rx="12" fill="#1e2a52"/>
+  <rect x="46" y="200" width="148" height="6" rx="3" fill="#d4af6a" opacity="0.7"/>
+  <!-- raised arm (behind the body) -->
+  <path d="M166 150 C184 128 192 102 190 78" fill="none" stroke="#1e2a52" stroke-width="30" stroke-linecap="round"/>
+  <path d="M166 150 C184 128 192 102 190 78" fill="none" stroke="#f7f2e8" stroke-width="22" stroke-linecap="round"/>
+  <!-- body -->
+  <ellipse cx="120" cy="158" rx="64" ry="50" fill="#f7f2e8" stroke="#1e2a52" stroke-width="4"/>
+  <!-- ears -->
+  <path d="M74 64 L80 22 L108 48 Z" fill="#f7f2e8" stroke="#1e2a52" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M82 52 L85 32 L99 46 Z" fill="#f2a7a0"/>
+  <path d="M166 64 L160 22 L132 48 Z" fill="#1e2a52" stroke="#1e2a52" stroke-width="4" stroke-linejoin="round"/>
+  <!-- head -->
+  <ellipse cx="120" cy="88" rx="58" ry="48" fill="#f7f2e8" stroke="#1e2a52" stroke-width="4"/>
+  <!-- calico patches -->
+  <path d="M120 41 C138 41 154 48 164 60 C150 62 138 58 128 50 C124 47 121 44 120 41 Z" fill="#1e2a52"/>
+  <path d="M68 76 C70 64 78 54 88 48 C92 58 88 70 78 78 C74 80 70 80 68 76 Z" fill="#e0533a"/>
+  <!-- raised paw (left paw of the cat), in front of the head -->
+  <circle cx="190" cy="66" r="17" fill="#f7f2e8" stroke="#1e2a52" stroke-width="4"/>
+  <ellipse cx="190" cy="70" rx="6" ry="5" fill="#f2a7a0"/>
+  <circle cx="182" cy="60" r="3" fill="#f2a7a0"/>
+  <circle cx="190" cy="56" r="3" fill="#f2a7a0"/>
+  <circle cx="198" cy="60" r="3" fill="#f2a7a0"/>
+  <!-- eyes: closed, smiling -->
+  <path d="M90 88 Q99 80 108 88" fill="none" stroke="#1e2a52" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 88 Q141 80 150 88" fill="none" stroke="#1e2a52" stroke-width="4" stroke-linecap="round"/>
+  <!-- cheeks -->
+  <ellipse cx="88" cy="102" rx="9" ry="5" fill="#f2a7a0" opacity="0.8"/>
+  <ellipse cx="152" cy="102" rx="9" ry="5" fill="#f2a7a0" opacity="0.8"/>
+  <!-- nose and mouth -->
+  <path d="M115 97 L125 97 L120 103 Z" fill="#e0533a"/>
+  <path d="M110 106 Q115 112 120 106 Q125 112 130 106" fill="none" stroke="#1e2a52" stroke-width="3" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <g stroke="#1e2a52" stroke-width="2.5" stroke-linecap="round">
+    <path d="M78 96 L56 92"/>
+    <path d="M78 102 L56 104"/>
+    <path d="M162 96 L184 92"/>
+    <path d="M162 102 L184 104"/>
+  </g>
+  <!-- collar and bell -->
+  <path d="M74 126 Q120 146 166 126" fill="none" stroke="#e0533a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="120" cy="142" r="10" fill="#d4af6a" stroke="#1e2a52" stroke-width="3"/>
+  <path d="M112 140 L128 140" stroke="#1e2a52" stroke-width="2"/>
+  <circle cx="120" cy="146" r="2" fill="#1e2a52"/>
+  <!-- koban held by the other paw -->
+  <ellipse cx="96" cy="176" rx="24" ry="30" fill="#d4af6a" stroke="#1e2a52" stroke-width="4"/>
+  <ellipse cx="96" cy="176" rx="17" ry="23" fill="none" stroke="#1e2a52" stroke-width="1.5" opacity="0.6"/>
+  <text x="96" y="171" font-family="'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1e2a52">回</text>
+  <text x="96" y="188" font-family="'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1e2a52">向</text>
+  <ellipse cx="78" cy="186" rx="12" ry="10" fill="#f7f2e8" stroke="#1e2a52" stroke-width="4"/>
+</svg>

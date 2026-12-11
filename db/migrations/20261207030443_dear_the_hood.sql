@@ -1,0 +1,1 @@
+CREATE INDEX `push_subscription_createdAt_endpoint_idx` ON `push_subscription` (`createdAt`,`endpoint`);

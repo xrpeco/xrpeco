@@ -1,0 +1,91 @@
+name: CI
+
+# Runs with no keys at all: `vp run env:init` writes random secrets and Cloudflare's always-pass Turnstile test keys,
+# so a fork and a public PR run the same job. Nothing here reads a repository secret or a Cloudflare account.
+# Pushes to branches other than main run through their pull request, so the same commit is not checked twice.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  # A new push to a PR supersedes its last run; every main commit keeps its own result.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: Check and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Actions are pinned to commit SHAs: a moved tag cannot change what runs here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # Bun from package.json's packageManager: tools/run.sh runs env:init and codegen on it, as locally.
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+      # Installs Vite+ and Node, then runs `vp install` with the dependency cache.
+      - uses: voidzero-dev/setup-vp@12ac3887d08942687c0a9b09c59b320aacd7bf11 # v1.22.1
+        with:
+          node-version: 24
+          cache: true
+      - run: vp run env:init
+      # Generated and gitignored, but type checking and tests import them.
+      - run: vp run codegen
+      # Every documented path exists, every Japanese doc has its English twin with the same headings and links.
+      - run: vp run docs:paths
+      - run: vpx .agents/skills/doc-sync/scripts/check-sync.ts
+      # Each locale's translations match the source strings: a new, changed or removed string leaves a diff here, and
+      # an entry still marked new has no translation yet.
+      - run: |
+          tools/run.sh fbtee prepare-translations --source-strings source_strings.json --output-dir translations --locales ja-JP zh-CN ko-KR vi-VN
+          vp fmt translations/*.json
+          git diff --exit-code -- translations
+          ! grep -l '"status": "new"' translations/*.json
+      # Fails when db/schema.ts, auth.ts or the snapshots disagree: `void db generate` would write a migration. Fix the
+      # declaration; a real schema change gets its migration committed with it.
+      - name: Check that the schema has no drift
+        run: |
+          vp run db:generate
+          if [ -n "$(git status --porcelain -- db/migrations)" ]; then
+            git status --short -- db/migrations
+            echo "::error::The schema has changes that no migration covers. Run 'vp run db:generate' and commit the result."
+            exit 1
+          fi
+      - run: vp check
+      - run: vp test --project node
+
+  browser:
+    name: Browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+      - uses: voidzero-dev/setup-vp@12ac3887d08942687c0a9b09c59b320aacd7bf11 # v1.22.1
+        with:
+          node-version: 24
+          cache: true
+      - run: vp run env:init
+      - run: vp run codegen
+      # The browser project of `vp test` runs in Chromium. The download is cached per Playwright version; the system
+      # libraries it needs are not in the cache, so a hit still installs those.
+      - id: playwright
+        run: echo "version=$(vp exec playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+      - id: playwright-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}-chromium
+      - if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: vp exec playwright install --with-deps chromium
+      - if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: vp exec playwright install-deps chromium
+      - run: vp test --project browser

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "AffectedNodes": [
+      {
+        "ModifiedNode": {
+          "FinalFields": {
+            "Account": "rp4NkZ6g4zTGARDtvkF1JGyRqymkPc7jtV",
+            "Balance": "22999940",
+            "Flags": 0,
+            "OwnerCount": 1,
+            "Sequence": 351115
+          },
+          "LedgerEntryType": "AccountRoot",
+          "LedgerIndex": "7FB538492602C3744C598D1959A97FBD62D97996DF05E541488783C7D9D6C02C",
+          "PreviousFields": {
+            "Balance": "23499940",
+            "Sequence": 351114
+          },
+          "PreviousTxnID": "DDA891BBD7A8DF0CA2A4D459CA7503FEB9B377FC96A778898DE21526F35024A2",
+          "PreviousTxnLgrSeq": 364053
+        }
+      },
+      {
+        "ModifiedNode": {
+          "FinalFields": {
+            "Account": "r9fdQavSzwFaBxqeEDsXEYfo3yX9WcrvQD",
+            "Balance": "16499980",
+            "Flags": 0,
+            "OwnerCount": 1,
+            "Sequence": 242203
+          },
+          "LedgerEntryType": "AccountRoot",
+          "LedgerIndex": "ABE72F73A43DB72B8569FD89C10FA1B0E144C356F384BF739F114DB3990307C2",
+          "PreviousFields": {
+            "Balance": "15999980"
+          },
+          "PreviousTxnID": "6D66C061EEF5FF8A5003B7A362A6CB440496E25DF13519504786771A35BFAC09",
+          "PreviousTxnLgrSeq": 346039
+        }
+      }
+    ],
+    "ParentBatchID": "2B1C3BDD30EC11A91D5A6DB882C13DCA9DD09BEA0B67A00400CCEA0CF5A4D08B",
+    "TransactionIndex": 3,
+    "TransactionResult": "tesSUCCESS",
+    "delivered_amount": "500000"
+  },
+  "tx_json": {
+    "Account": "rp4NkZ6g4zTGARDtvkF1JGyRqymkPc7jtV",
+    "DeliverMax": "500000",
+    "Destination": "r9fdQavSzwFaBxqeEDsXEYfo3yX9WcrvQD",
+    "DestinationTag": 1,
+    "Fee": "0",
+    "Flags": 1073741824,
+    "InvoiceID": "8C54DE64116116C527F799F424206511A43575C3319FC3577493AF2817F2C686",
+    "Memos": [
+      {
+        "Memo": {
+          "MemoData": "7B22626F78223A22746F6B796F2D6B6F646F6D6F222C226D657373616765223A22E58B95E4BD9CE7A2BAE8AA8D227D",
+          "MemoFormat": "6170706C69636174696F6E2F6A736F6E",
+          "MemoType": "7872702E65636F2F676966742F7631"
+        }
+      }
+    ],
+    "Sequence": 351114,
+    "SigningPubKey": "",
+    "SourceTag": 4539215,
+    "TransactionType": "Payment",
+    "ledger_index": 364053,
+    "ctid": "C0058E1500030001",
+    "date": 850189841
+  },
+  "ledger_index": 364053,
+  "hash": "EB64106F2086A2307F5CCC7C5F56A029F541AE40FD110AC65CE83C0FF3EB5D24",
+  "ledger_hash": "1001E3200DF3CB5D1D8DDD2E40081307A095913880E30E548A11EF07C97049AF",
+  "close_time_iso": "2026-12-10T03:50:41Z",
+  "validated": true
+}

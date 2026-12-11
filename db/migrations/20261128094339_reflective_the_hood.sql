@@ -1,0 +1,1 @@
+ALTER TABLE `campaign_ledger` ADD `changedAt` integer;

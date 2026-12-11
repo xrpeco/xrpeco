@@ -1,0 +1,124 @@
+[
+  {
+    "code": 551,
+    "comments": {
+      "freeFormComment": ""
+    },
+    "earthquake": {
+      "domesticTsunami": "None",
+      "foreignTsunami": "Unknown",
+      "hypocenter": {
+        "depth": 10,
+        "latitude": 32.3,
+        "longitude": 130.4,
+        "magnitude": 3.9,
+        "name": "熊本県天草・芦北地方"
+      },
+      "maxScale": 30,
+      "time": "2026/11/20 13:50:00"
+    },
+    "id": "6affd24a7197390691254659",
+    "issue": {
+      "correct": "None",
+      "source": "気象庁",
+      "time": "2026/11/20 13:53:29",
+      "type": "DetailScale"
+    },
+    "points": [
+      {
+        "addr": "球磨村渡",
+        "isArea": false,
+        "pref": "熊本県",
+        "scale": 30
+      },
+      {
+        "addr": "人吉市西間下町",
+        "isArea": false,
+        "pref": "熊本県",
+        "scale": 10
+      }
+    ],
+    "time": "2026/11/20 13:53:30.786",
+    "timestamp": {
+      "convert": "2026/11/20 13:53:30.776",
+      "register": "2026/11/20 13:53:30.786"
+    },
+    "user_agent": "jmaxml-seis-parser-go, relay, register-api",
+    "ver": "20231023"
+  },
+  {
+    "code": 551,
+    "comments": {
+      "freeFormComment": ""
+    },
+    "earthquake": {
+      "domesticTsunami": "None",
+      "foreignTsunami": "Unknown",
+      "hypocenter": {
+        "depth": 10,
+        "latitude": 32.3,
+        "longitude": 130.4,
+        "magnitude": 3.9,
+        "name": "熊本県天草・芦北地方"
+      },
+      "maxScale": -1,
+      "time": "2026/11/20 13:50:00"
+    },
+    "id": "6affd20e7197390691254658",
+    "issue": {
+      "correct": "None",
+      "source": "気象庁",
+      "time": "2026/11/20 13:52:29",
+      "type": "Destination"
+    },
+    "points": [],
+    "time": "2026/11/20 13:52:30.469",
+    "timestamp": {
+      "convert": "2026/11/20 13:52:30.462",
+      "register": "2026/11/20 13:52:30.469"
+    },
+    "user_agent": "jmaxml-seis-parser-go, relay, register-api",
+    "ver": "20231023"
+  },
+  {
+    "code": 551,
+    "comments": {
+      "freeFormComment": ""
+    },
+    "earthquake": {
+      "domesticTsunami": "Checking",
+      "foreignTsunami": "Unknown",
+      "hypocenter": {
+        "depth": -1,
+        "latitude": -200,
+        "longitude": -200,
+        "magnitude": -1,
+        "name": ""
+      },
+      "maxScale": 30,
+      "time": "2026/11/20 13:50:00"
+    },
+    "id": "6affd1d67197390691254657",
+    "issue": {
+      "correct": "None",
+      "source": "気象庁",
+      "time": "2026/11/20 13:51:32",
+      "type": "ScalePrompt"
+    },
+    "points": [
+      {
+        "addr": "熊本県球磨",
+        "isArea": true,
+        "pref": "熊本県",
+        "scale": 30
+      }
+    ],
+    "time": "2026/11/20 13:51:34.39",
+    "timestamp": {
+      "convert": "2026/11/20 13:51:34.383",
+      "register": "2026/11/20 13:51:34.39"
+    },
+    "user_agent": "jmaxml-seis-parser-go, relay, register-api",
+    "ver": "20231023"
+  }
+]

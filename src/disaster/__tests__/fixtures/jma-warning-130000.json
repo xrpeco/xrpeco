@@ -1,0 +1,280 @@
+[
+  {
+    "dataTypeCode": "VPWW55",
+    "headlineText": "注意報を解除します。",
+    "infoType": "発表",
+    "publishingOffice": "気象庁",
+    "reportDatetime": "2026-11-05T13:45:00+09:00",
+    "warning": {
+      "class10Items": [
+        {
+          "areaCode": "130010",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130020",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130030",
+          "kinds": [
+            {
+              "code": "10",
+              "status": "解除"
+            }
+          ]
+        },
+        {
+          "areaCode": "130040",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ],
+      "class20Items": [
+        {
+          "areaCode": "1310100",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "dataTypeCode": "VPWW56",
+    "headlineText": "注意報を解除します。",
+    "infoType": "発表",
+    "publishingOffice": "気象庁",
+    "reportDatetime": "2026-11-18T05:09:00+09:00",
+    "warning": {
+      "class10Items": [
+        {
+          "areaCode": "130010",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130020",
+          "kinds": [
+            {
+              "code": "29",
+              "status": "解除"
+            }
+          ]
+        },
+        {
+          "areaCode": "130030",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130040",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ],
+      "class20Items": [
+        {
+          "areaCode": "1310100",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "dataTypeCode": "VPWW58",
+    "headlineText": "伊豆諸島北部、伊豆諸島南部では、強風に注意してください。",
+    "infoType": "発表",
+    "publishingOffice": "気象庁",
+    "reportDatetime": "2026-11-21T16:05:00+09:00",
+    "warning": {
+      "class10Items": [
+        {
+          "areaCode": "130010",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130020",
+          "kinds": [
+            {
+              "code": "15",
+              "status": "継続"
+            }
+          ]
+        },
+        {
+          "areaCode": "130030",
+          "kinds": [
+            {
+              "code": "15",
+              "status": "継続"
+            }
+          ]
+        },
+        {
+          "areaCode": "130040",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ],
+      "class20Items": [
+        {
+          "areaCode": "1310100",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "dataTypeCode": "VPWW59",
+    "headlineText": "伊豆諸島北部、伊豆諸島南部では、高波に注意してください。",
+    "infoType": "発表",
+    "publishingOffice": "気象庁",
+    "reportDatetime": "2026-11-21T10:02:00+09:00",
+    "warning": {
+      "class10Items": [
+        {
+          "areaCode": "130010",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130020",
+          "kinds": [
+            {
+              "code": "16",
+              "status": "継続"
+            }
+          ]
+        },
+        {
+          "areaCode": "130030",
+          "kinds": [
+            {
+              "code": "16",
+              "status": "継続"
+            }
+          ]
+        },
+        {
+          "areaCode": "130040",
+          "kinds": [
+            {
+              "code": "16",
+              "status": "解除"
+            }
+          ]
+        }
+      ],
+      "class20Items": [
+        {
+          "areaCode": "1310100",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "dataTypeCode": "VPWW61",
+    "headlineText": "伊豆諸島南部では、急な強い雨や落雷と、空気の乾燥した状態が続くため火の取り扱いに注意してください。",
+    "infoType": "発表",
+    "publishingOffice": "気象庁",
+    "reportDatetime": "2026-11-21T16:05:00+09:00",
+    "warning": {
+      "class10Items": [
+        {
+          "areaCode": "130010",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130020",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        },
+        {
+          "areaCode": "130030",
+          "kinds": [
+            {
+              "code": "14",
+              "status": "発表",
+              "additions": ["突風"]
+            },
+            {
+              "code": "21",
+              "status": "継続"
+            }
+          ]
+        },
+        {
+          "areaCode": "130040",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ],
+      "class20Items": [
+        {
+          "areaCode": "1310100",
+          "kinds": [
+            {
+              "status": "発表警報・注意報はなし"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

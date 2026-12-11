@@ -1,0 +1,37 @@
+[
+  {
+    "areas": [],
+    "cancelled": true,
+    "code": 552,
+    "issue": {
+      "source": "気象庁",
+      "time": "2026/07/28 18:10:10",
+      "type": "Focus"
+    },
+    "time": "2026/07/28 18:10:11.31"
+  },
+  {
+    "areas": [
+      {
+        "firstHeight": {
+          "condition": "津波到達中と推測"
+        },
+        "grade": "Watch",
+        "immediate": true,
+        "maxHeight": {
+          "description": "１ｍ",
+          "value": 1
+        },
+        "name": "有明・八代海"
+      }
+    ],
+    "cancelled": false,
+    "code": 552,
+    "issue": {
+      "source": "気象庁",
+      "time": "2026/07/28 16:29:13",
+      "type": "Focus"
+    },
+    "time": "2026/07/28 16:29:15.106"
+  }
+]

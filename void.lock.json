@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "source": {
+    "name": "eco",
+    "preview_urls": true,
+    "routes": [
+      {
+        "custom_domain": true,
+        "pattern": "xrp.eco"
+      }
+    ],
+    "workers_dev": true,
+    "durable_objects": {
+      "bindings": [
+        {
+          "class_name": "VoidLiveStreamDurableObject",
+          "name": "VOID_LIVE"
+        }
+      ]
+    },
+    "migrations": [
+      {
+        "new_sqlite_classes": [
+          "VoidLiveStreamDurableObject"
+        ],
+        "tag": "live-v1"
+      }
+    ],
+    "ratelimits": [
+      {
+        "name": "RATE_WRITE",
+        "namespace_id": "8101",
+        "simple": {
+          "limit": 60,
+          "period": 60
+        }
+      },
+      {
+        "name": "RATE_STRICT",
+        "namespace_id": "8102",
+        "simple": {
+          "limit": 80,
+          "period": 60
+        }
+      },
+      {
+        "name": "RATE_READ",
+        "namespace_id": "8103",
+        "simple": {
+          "limit": 600,
+          "period": 60
+        }
+      }
+    ],
+    "observability": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "logs": {
+        "invocation_logs": true
+      }
+    }
+  },
+  "resolved": {
+    "name": "eco",
+    "preview_urls": true,
+    "routes": [
+      {
+        "custom_domain": true,
+        "pattern": "xrp.eco"
+      }
+    ],
+    "workers_dev": true,
+    "durable_objects": {
+      "bindings": [
+        {
+          "class_name": "VoidLiveStreamDurableObject",
+          "name": "VOID_LIVE"
+        },
+        {
+          "name": "CallRoomWs",
+          "class_name": "CallRoomWs"
+        },
+        {
+          "name": "PAYMENT_CHANNEL_SESSION",
+          "class_name": "PaymentChannelSessionDurableObject"
+        }
+      ]
+    },
+    "migrations": [
+      {
+        "new_sqlite_classes": [
+          "VoidLiveStreamDurableObject"
+        ],
+        "tag": "live-v1"
+      },
+      {
+        "tag": "void-ws-v1",
+        "new_sqlite_classes": [
+          "CallRoomWs"
+        ]
+      },
+      {
+        "tag": "void-durable-payment-channel-session-v1",
+        "new_sqlite_classes": [
+          "PaymentChannelSessionDurableObject"
+        ]
+      }
+    ],
+    "ratelimits": [
+      {
+        "name": "RATE_WRITE",
+        "namespace_id": "8101",
+        "simple": {
+          "limit": 60,
+          "period": 60
+        }
+      },
+      {
+        "name": "RATE_STRICT",
+        "namespace_id": "8102",
+        "simple": {
+          "limit": 80,
+          "period": 60
+        }
+      },
+      {
+        "name": "RATE_READ",
+        "namespace_id": "8103",
+        "simple": {
+          "limit": 600,
+          "period": 60
+        }
+      }
+    ],
+    "observability": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "logs": {
+        "invocation_logs": true
+      }
+    },
+    "account_id": "52b4505d443ffc27a507e90c724da11a",
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "void-db",
+        "database_id": "69385d70-bf32-4719-9ea0-669a0f2d2529",
+        "migrations_dir": "./db/migrations"
+      }
+    ],
+    "compatibility_date": "2026-02-24",
+    "kv_namespaces": [
+      {
+        "binding": "KV",
+        "id": "05cf4e7b790741eaab3ce34b55d966c1"
+      }
+    ],
+    "r2_buckets": [
+      {
+        "binding": "STORAGE",
+        "bucket_name": "void-storage"
+      }
+    ]
+  },
+  "text": "{\n  \"name\": \"eco\",\n  \"preview_urls\": true,\n  \"routes\": [\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"xrp.eco\"\n    }\n  ],\n  \"workers_dev\": true,\n  \"durable_objects\": {\n    \"bindings\": [\n      {\n        \"class_name\": \"VoidLiveStreamDurableObject\",\n        \"name\": \"VOID_LIVE\"\n      },\n      {\n        \"name\": \"CallRoomWs\",\n        \"class_name\": \"CallRoomWs\"\n      },\n      {\n        \"name\": \"PAYMENT_CHANNEL_SESSION\",\n        \"class_name\": \"PaymentChannelSessionDurableObject\"\n      }\n    ]\n  },\n  \"migrations\": [\n    {\n      \"new_sqlite_classes\": [\n        \"VoidLiveStreamDurableObject\"\n      ],\n      \"tag\": \"live-v1\"\n    },\n    {\n      \"tag\": \"void-ws-v1\",\n      \"new_sqlite_classes\": [\n        \"CallRoomWs\"\n      ]\n    },\n    {\n      \"tag\": \"void-durable-payment-channel-session-v1\",\n      \"new_sqlite_classes\": [\n        \"PaymentChannelSessionDurableObject\"\n      ]\n    }\n  ],\n  \"ratelimits\": [\n    {\n      \"name\": \"RATE_WRITE\",\n      \"namespace_id\": \"8101\",\n      \"simple\": {\n        \"limit\": 60,\n        \"period\": 60\n      }\n    },\n    {\n      \"name\": \"RATE_STRICT\",\n      \"namespace_id\": \"8102\",\n      \"simple\": {\n        \"limit\": 80,\n        \"period\": 60\n      }\n    },\n    {\n      \"name\": \"RATE_READ\",\n      \"namespace_id\": \"8103\",\n      \"simple\": {\n        \"limit\": 600,\n        \"period\": 60\n      }\n    }\n  ],\n  \"observability\": {\n    \"enabled\": true,\n    \"head_sampling_rate\": 1,\n    \"logs\": {\n      \"invocation_logs\": true\n    }\n  },\n  \"account_id\": \"52b4505d443ffc27a507e90c724da11a\",\n  \"d1_databases\": [\n    {\n      \"binding\": \"DB\",\n      \"database_name\": \"void-db\",\n      \"database_id\": \"69385d70-bf32-4719-9ea0-669a0f2d2529\",\n      \"migrations_dir\": \"./db/migrations\"\n    }\n  ],\n  \"compatibility_date\": \"2026-02-24\",\n  \"kv_namespaces\": [\n    {\n      \"binding\": \"KV\",\n      \"id\": \"05cf4e7b790741eaab3ce34b55d966c1\"\n    }\n  ],\n  \"r2_buckets\": [\n    {\n      \"binding\": \"STORAGE\",\n      \"bucket_name\": \"void-storage\"\n    }\n  ]\n}\n"
+}

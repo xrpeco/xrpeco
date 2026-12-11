@@ -1,0 +1,1 @@
+ALTER TABLE `push_subscription` ADD `accounts` text DEFAULT '' NOT NULL;
