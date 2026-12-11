@@ -32,6 +32,9 @@ export const ORACLE_SCENARIO: OracleScenario = {
   zones: DISASTER_ZONES,
 };
 
+/** The scenario quake's epicentre, for the damage map. */
+export const SCENARIO_EPICENTRE = SCENARIO_QUAKE_RECORD.earthquake.hypocenter;
+
 /** Verify's damage-oracle check of one grant's memo against the published attestation (src/relief/oracle.ts). */
 export const verifyGrantOracle = ({
   attestation,

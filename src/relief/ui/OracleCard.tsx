@@ -13,6 +13,7 @@ import {
 } from '../oracle.ts';
 import { type DisasterZone, intensityLabel } from '../types.ts';
 import { STACKED_TABLE, explorerTx } from './reliefView.ts';
+import { TIER_COLORS } from './tierColors.ts';
 
 const INTENSITIES: ReadonlyArray<string> = ['6強', '6弱', '5強', '5弱'];
 
@@ -129,6 +130,54 @@ function WardWhy({
   );
 }
 
+/**
+ * A ward's score as a 0–100 bar split into what each input added (ward-score/1), with ticks at the tier thresholds, so
+ * the table reads at a glance which wards crossed which line and why. The number stays beside it.
+ */
+function ScoreBar({
+  population,
+  ward,
+}: {
+  population: number | undefined;
+  ward: OracleView['wards'][number];
+}) {
+  const parts =
+    population === undefined
+      ? null
+      : wardScoreParts(ward.scale, ward.ai, population, ward.residentReports);
+  const color = TIER_COLORS[severityTier(ward.score)];
+
+  return (
+    <span className="inline-flex min-w-36 items-center justify-end gap-2">
+      <span
+        aria-hidden
+        className="relative flex h-2.5 w-28 overflow-hidden rounded-full bg-base-300"
+      >
+        {parts === null ? (
+          <span className="h-full" style={{ backgroundColor: color, width: `${ward.score}%` }} />
+        ) : (
+          <>
+            <span className="h-full bg-info" style={{ width: `${parts.intensity}%` }} />
+            <span
+              className="h-full"
+              style={{ backgroundColor: color, width: `${parts.damage}%` }}
+            />
+            <span className="h-full bg-accent" style={{ width: `${parts.resident}%` }} />
+          </>
+        )}
+        {TIER_THRESHOLDS.map((threshold) => (
+          <span
+            className="absolute inset-y-0 w-px bg-base-content/50"
+            key={threshold}
+            style={{ left: `${threshold}%` }}
+          />
+        ))}
+      </span>
+      <span className="w-6 text-right font-semibold">{ward.score}</span>
+    </span>
+  );
+}
+
 function OracleWardTable({
   wards,
   zones,
@@ -214,11 +263,12 @@ function OracleWardTable({
                   {tallyText(ward.tally)}
                 </td>
                 <td className="text-right font-mono text-xs tabular-nums" data-label={column.score}>
-                  {ward.score}
+                  <ScoreBar population={zone?.population} ward={ward} />
                 </td>
                 <td className="text-right" data-label={column.tier}>
                   <span
-                    className={`badge badge-sm ${tier === 0 ? 'badge-ghost' : 'badge-warning'}`}
+                    className="badge border-0 badge-sm font-semibold text-black"
+                    style={{ backgroundColor: TIER_COLORS[tier] }}
                   >
                     {tier}
                   </span>
@@ -358,6 +408,37 @@ export default function OracleCard({
             </fbt>
           </p>
           <OracleWardTable wards={view.wards} zones={zones} />
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-base-content/70">
+            <span className="inline-flex items-center gap-1.5">
+              <span aria-hidden className="h-2 w-4 rounded-sm bg-info" />
+              <fbt desc="Relief oracle score bar legend: the part of the score from seismic intensity">
+                Intensity
+              </fbt>
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span
+                aria-hidden
+                className="h-2 w-4 rounded-sm"
+                style={{
+                  background: `linear-gradient(90deg, ${TIER_COLORS[1]}, ${TIER_COLORS[3]})`,
+                }}
+              />
+              <fbt desc="Relief oracle score bar legend: the part of the score from the AI damage count, coloured by tier">
+                AI damage count (tier colour)
+              </fbt>
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span aria-hidden className="h-2 w-4 rounded-sm bg-accent" />
+              <fbt desc="Relief oracle score bar legend: the part of the score from resident reports">
+                Resident reports
+              </fbt>
+            </span>
+            <span>
+              <fbt desc="Relief oracle score bar legend: the tick marks on each bar are the tier thresholds">
+                Ticks: tier lines at 25, 50 and 75
+              </fbt>
+            </span>
+          </p>
           <p className="max-w-prose text-xs text-base-content/70">
             <fbt desc="Relief Layer 1 oracle: the kinds of data the attestation names as unavailable, which no ward's score or tier uses; param is the list">
               Not used for any ward, for want of a source:{' '}

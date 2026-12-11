@@ -26939,6 +26939,248 @@
         }
       ],
       "types": []
+    },
+    "eUMDzQhom90T8t2xfPrz5w==": {
+      "description": "Relief damage map: severity tier 0 to 3 from the ward score; param is the tier",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "段階 {tier}",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "aAaTOVO20030KsKmpGBDrA==": {
+      "description": "Relief damage map: popup when the ward has no score",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "AI の点数はまだ記録されていません",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "aXUKty4U3Sr1v6pJ5ES9tg==": {
+      "description": "Relief damage map: popup label before the ward score",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "点数",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "uXwfFwYdZ+WzWy4TnngSoQ==": {
+      "description": "Relief damage map: popup label before the ward tally",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "自治体の集計",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FQPEIj6RAeGimcFCnJ8J8g==": {
+      "description": "Relief damage map: when a synthetic report was posted, in minutes after the quake",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "+{minutes} 分",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "Ae4HNXYwtZDBgJCNqfbraQ==": {
+      "description": "Relief damage map: zoom in button",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "拡大",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "SSN9VjFxj5uQtc51hUBuow==": {
+      "description": "Relief damage map: zoom out button",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "縮小",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "hR2c0q/gYfsxUTMFJgEgYQ==": {
+      "description": "Relief damage map: attribution label before the map tile provider",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "出典:",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FJRNLkTIc2ZRj069W3rcjA==": {
+      "description": "Relief damage map: name of the map tile provider in the attribution",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "地理院タイル（国土地理院）",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "azTh7Wm8wWjGoS1UH91+YA==": {
+      "description": "Relief damage map: label on the scenario quake epicentre",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "震源",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "I9kt8bT+UOZsWWqlJgWNBg==": {
+      "description": "Relief damage map: the map library could not be loaded",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "被害マップを読み込めませんでした。接続を確かめて、ページを再読み込みしてください。",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "nCZ7QO/VBhj3juODU1YlCg==": {
+      "description": "Relief damage map: heading",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "被害マップ: 区ごとの AI の重さの段階",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "VPIKYrEi5IjrOWuSXsVi1A==": {
+      "description": "Relief damage map: button that replays the reports dropping onto the map",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "報告を再生",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "+8aQndG4rsc9EbPAUDnWnA==": {
+      "description": "Relief damage map: map region label for screen readers",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "被害を受けた区の地図",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "pOZQb1P8k6EVlUK7nI/KDA==": {
+      "description": "Relief damage map: legend label",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "凡例",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "xNg3z1wqPktGUHBuoW2Xkg==": {
+      "description": "Relief damage map: legend entry for the scenario epicentre",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "震源",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "EcLf6ues6uuEWbkbpSlTww==": {
+      "description": "Relief damage map: legend entry for a synthetic damage report",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "被害の報告",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FnCG1uYpkVwXWt39AenavA==": {
+      "description": "Relief damage map: what the circles and dots mean and that the data is synthetic",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "円の大きさと色は、各区について記録された AI の点数と重さの段階を表します。点は AI が読んだ合成の被害報告で、投稿された順に現れます。想定シナリオのデータで、実際の地震ではありません。",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "EQtLCbeJZnE4uuUD6ufHcQ==": {
+      "description": "Relief oracle score bar legend: the part of the score from seismic intensity",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "震度",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "4m3HAHO8r6CxiOSLXJ6lCA==": {
+      "description": "Relief oracle score bar legend: the part of the score from the AI damage count, coloured by tier",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "AI の被害件数（段階の色）",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "0+Tx3lEavRCQHJj7alFndw==": {
+      "description": "Relief oracle score bar legend: the part of the score from resident reports",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "住民の報告",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "HOV917I/9G+rgeVzy3xbpQ==": {
+      "description": "Relief oracle score bar legend: the tick marks on each bar are the tier thresholds",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "目盛り: 段階の境目 25・50・75",
+          "variations": {}
+        }
+      ],
+      "types": []
     }
   }
 }

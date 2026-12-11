@@ -26939,6 +26939,248 @@
         }
       ],
       "types": []
+    },
+    "eUMDzQhom90T8t2xfPrz5w==": {
+      "description": "Relief damage map: severity tier 0 to 3 from the ward score; param is the tier",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Mức {tier}",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "aAaTOVO20030KsKmpGBDrA==": {
+      "description": "Relief damage map: popup when the ward has no score",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Chưa ghi nhận điểm AI",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "aXUKty4U3Sr1v6pJ5ES9tg==": {
+      "description": "Relief damage map: popup label before the ward score",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Điểm",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "uXwfFwYdZ+WzWy4TnngSoQ==": {
+      "description": "Relief damage map: popup label before the ward tally",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Số liệu của chính quyền địa phương",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FQPEIj6RAeGimcFCnJ8J8g==": {
+      "description": "Relief damage map: when a synthetic report was posted, in minutes after the quake",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "+{minutes} phút",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "Ae4HNXYwtZDBgJCNqfbraQ==": {
+      "description": "Relief damage map: zoom in button",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Phóng to",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "SSN9VjFxj5uQtc51hUBuow==": {
+      "description": "Relief damage map: zoom out button",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Thu nhỏ",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "hR2c0q/gYfsxUTMFJgEgYQ==": {
+      "description": "Relief damage map: attribution label before the map tile provider",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Nguồn:",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FJRNLkTIc2ZRj069W3rcjA==": {
+      "description": "Relief damage map: name of the map tile provider in the attribution",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Bản đồ GSI (Cục Thông tin Không gian Địa lý Nhật Bản)",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "azTh7Wm8wWjGoS1UH91+YA==": {
+      "description": "Relief damage map: label on the scenario quake epicentre",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Tâm chấn",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "I9kt8bT+UOZsWWqlJgWNBg==": {
+      "description": "Relief damage map: the map library could not be loaded",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Không tải được bản đồ thiệt hại. Hãy kiểm tra kết nối rồi tải lại trang.",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "nCZ7QO/VBhj3juODU1YlCg==": {
+      "description": "Relief damage map: heading",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Bản đồ thiệt hại: mức độ nghiêm trọng theo AI của từng quận",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "VPIKYrEi5IjrOWuSXsVi1A==": {
+      "description": "Relief damage map: button that replays the reports dropping onto the map",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Phát lại các báo cáo",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "+8aQndG4rsc9EbPAUDnWnA==": {
+      "description": "Relief damage map: map region label for screen readers",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Bản đồ các quận bị thiệt hại",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "pOZQb1P8k6EVlUK7nI/KDA==": {
+      "description": "Relief damage map: legend label",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Chú giải",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "xNg3z1wqPktGUHBuoW2Xkg==": {
+      "description": "Relief damage map: legend entry for the scenario epicentre",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Tâm chấn",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "EcLf6ues6uuEWbkbpSlTww==": {
+      "description": "Relief damage map: legend entry for a synthetic damage report",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Báo cáo thiệt hại",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FnCG1uYpkVwXWt39AenavA==": {
+      "description": "Relief damage map: what the circles and dots mean and that the data is synthetic",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Kích thước và màu của vòng tròn theo điểm AI và mức độ nghiêm trọng đã ghi của từng quận; các chấm là báo cáo thiệt hại tổng hợp mà AI đã đọc, hiện theo thứ tự được đăng. Đây là dữ liệu kịch bản, không phải trận động đất thật.",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "EQtLCbeJZnE4uuUD6ufHcQ==": {
+      "description": "Relief oracle score bar legend: the part of the score from seismic intensity",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Cường độ",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "4m3HAHO8r6CxiOSLXJ6lCA==": {
+      "description": "Relief oracle score bar legend: the part of the score from the AI damage count, coloured by tier",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Số thiệt hại theo AI (màu mức)",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "0+Tx3lEavRCQHJj7alFndw==": {
+      "description": "Relief oracle score bar legend: the part of the score from resident reports",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Báo cáo của cư dân",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "HOV917I/9G+rgeVzy3xbpQ==": {
+      "description": "Relief oracle score bar legend: the tick marks on each bar are the tier thresholds",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "Vạch chia: ngưỡng mức 25, 50 và 75",
+          "variations": {}
+        }
+      ],
+      "types": []
     }
   }
 }

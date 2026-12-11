@@ -26939,6 +26939,248 @@
         }
       ],
       "types": []
+    },
+    "eUMDzQhom90T8t2xfPrz5w==": {
+      "description": "Relief damage map: severity tier 0 to 3 from the ward score; param is the tier",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "等级 {tier}",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "aAaTOVO20030KsKmpGBDrA==": {
+      "description": "Relief damage map: popup when the ward has no score",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "尚未记录 AI 评分",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "aXUKty4U3Sr1v6pJ5ES9tg==": {
+      "description": "Relief damage map: popup label before the ward score",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "评分",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "uXwfFwYdZ+WzWy4TnngSoQ==": {
+      "description": "Relief damage map: popup label before the ward tally",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "市区町村统计",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FQPEIj6RAeGimcFCnJ8J8g==": {
+      "description": "Relief damage map: when a synthetic report was posted, in minutes after the quake",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "+{minutes} 分钟",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "Ae4HNXYwtZDBgJCNqfbraQ==": {
+      "description": "Relief damage map: zoom in button",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "放大",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "SSN9VjFxj5uQtc51hUBuow==": {
+      "description": "Relief damage map: zoom out button",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "缩小",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "hR2c0q/gYfsxUTMFJgEgYQ==": {
+      "description": "Relief damage map: attribution label before the map tile provider",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "来源：",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FJRNLkTIc2ZRj069W3rcjA==": {
+      "description": "Relief damage map: name of the map tile provider in the attribution",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "地理院地图瓦片（日本国土地理院）",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "azTh7Wm8wWjGoS1UH91+YA==": {
+      "description": "Relief damage map: label on the scenario quake epicentre",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "震中",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "I9kt8bT+UOZsWWqlJgWNBg==": {
+      "description": "Relief damage map: the map library could not be loaded",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "无法加载受灾地图。请检查网络连接并重新加载页面。",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "nCZ7QO/VBhj3juODU1YlCg==": {
+      "description": "Relief damage map: heading",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "受灾地图：各区的 AI 严重等级",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "VPIKYrEi5IjrOWuSXsVi1A==": {
+      "description": "Relief damage map: button that replays the reports dropping onto the map",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "重放报告",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "+8aQndG4rsc9EbPAUDnWnA==": {
+      "description": "Relief damage map: map region label for screen readers",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "受灾各区地图",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "pOZQb1P8k6EVlUK7nI/KDA==": {
+      "description": "Relief damage map: legend label",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "图例",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "xNg3z1wqPktGUHBuoW2Xkg==": {
+      "description": "Relief damage map: legend entry for the scenario epicentre",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "震中",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "EcLf6ues6uuEWbkbpSlTww==": {
+      "description": "Relief damage map: legend entry for a synthetic damage report",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "受灾报告",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "FnCG1uYpkVwXWt39AenavA==": {
+      "description": "Relief damage map: what the circles and dots mean and that the data is synthetic",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "圆圈的大小和颜色对应各区记录的 AI 评分和严重等级；圆点是 AI 读取的合成受灾报告，按发布顺序出现。这是设想情景的数据，并非真实地震。",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "EQtLCbeJZnE4uuUD6ufHcQ==": {
+      "description": "Relief oracle score bar legend: the part of the score from seismic intensity",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "烈度",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "4m3HAHO8r6CxiOSLXJ6lCA==": {
+      "description": "Relief oracle score bar legend: the part of the score from the AI damage count, coloured by tier",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "AI 受灾数（等级颜色）",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "0+Tx3lEavRCQHJj7alFndw==": {
+      "description": "Relief oracle score bar legend: the part of the score from resident reports",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "居民报告",
+          "variations": {}
+        }
+      ],
+      "types": []
+    },
+    "HOV917I/9G+rgeVzy3xbpQ==": {
+      "description": "Relief oracle score bar legend: the tick marks on each bar are the tier thresholds",
+      "tokens": [],
+      "translations": [
+        {
+          "translation": "刻度：等级分界线 25、50、75",
+          "variations": {}
+        }
+      ],
+      "types": []
     }
   }
 }
