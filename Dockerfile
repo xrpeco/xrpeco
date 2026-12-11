@@ -4,7 +4,7 @@
 # (db/demo/seed.ts).
 # Bun installs the dependencies and writes each container's .env (tools/env-init.ts). Node runs the build-time setup
 # (ECO_RUNTIME=node, tools/run.sh) and `vp dev` (miniflare fails on Bun), so only the node binary is copied in.
-FROM node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS node
+FROM node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 AS node
 
 FROM oven/bun:1.4.5-slim@sha256:b780593f3e10918cbdaec3d5a08d52224b9198069a65eb47812085c2ec007643
 COPY --from=node /usr/local/bin/node /usr/local/bin/node
