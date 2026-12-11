@@ -11,6 +11,9 @@ fonts:
   provider: none
 # `vp run slides:pdf` の PDF。build:worker が dist に写す (コミットしない)。
 download: /pitch-ja.pdf
+# 発表者ビュー (/presenter) は持ち時間 (動画を含めて 3 分) を逆算で数える。
+duration: 3min
+timer: countdown
 ---
 
 <div class="cover-grid">

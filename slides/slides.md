@@ -11,8 +11,8 @@ fonts:
   provider: none
 # The PDF from `vp run slides:pdf`; build:worker copies it into dist (it is not committed).
 download: /pitch.pdf
-# Presenter view (/presenter) counts down the pitch slot; the spoken script (tools/demo/out/pitch.md) is in each slide's notes.
-duration: 4min
+# Presenter view (/presenter) counts down the pitch slot (3 minutes, any video included); the spoken script (tools/demo/out/pitch.md) is in each slide's notes.
+duration: 3min
 timer: countdown
 ---
 
