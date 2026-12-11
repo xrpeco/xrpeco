@@ -465,7 +465,7 @@ const V3_CLIPS = new Map<string, NonNullable<BeatSpec['clip']>>([
   [
     '04-statute',
     {
-      end: 33,
+      end: 26.6,
       file: `${OUT_DIR}/film53${lang === 'ja' ? '' : '-en'}/01-eligibility.mp4`,
       start: 0.5,
     },

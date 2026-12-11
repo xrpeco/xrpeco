@@ -1117,10 +1117,13 @@ const reliefScenes: Array<Scene> = [
     name: 'eligibility',
     run: async (page) => {
       await openReady(page, '/relief');
-      // The damage map first: the reports drop in over about 7 s, then the wards pulse.
-      await scrollTo(page.locator('main #damage-map'), 10);
-      await scrollTo(page.locator('main table').first(), 8);
-      await show(page.locator('main table').first().locator('tbody tr').last(), 6);
+      // The damage map first: the reports drop in over about 7 s, then the wards pulse, then Mrs. Sato's pin opens her
+      // grants (the household picked by default).
+      await scrollTo(page.locator('main #damage-map'), 8);
+      await click(page.locator('main #damage-map .leaflet-marker-icon[title]').first(), 4);
+      // The statute table only in passing: the AI oracle table below carries this beat.
+      await scrollTo(page.locator('main table').first(), 2);
+      await show(page.locator('main table').first().locator('tbody tr').last(), 2);
       // Layer 1's AI oracle: each ward's AI counts beside the municipal tally, its score and severity tier (which sizes
       // only the international fund's grant), then where its hash sits on the ledger (the anchor link, or the line
       // saying the next grant will carry it). Scoped to main: just after hydration the streamed server copy still sits
