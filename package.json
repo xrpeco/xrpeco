@@ -91,7 +91,7 @@
     "@cloudflare/workers-types": "catalog:",
     "@effect/platform-node": "^4.2.1",
     "@hono/cli": "^1.0.0",
-    "@nkzw/fbtee-compiler": "^6.0.1",
+    "@nkzw/fbtee-compiler": "^7.0.0",
     "@nkzw/oxlint-config": "^4.1.1",
     "@nkzw/vite-plugin-fbtee": "^6.0.1",
     "@tailwindcss/vite": "^4.3.5",
