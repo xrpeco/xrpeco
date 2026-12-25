@@ -6,7 +6,7 @@
 # (ECO_RUNTIME=node, tools/run.sh) and `vp dev` (miniflare fails on Bun), so only the node binary is copied in.
 FROM node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS node
 
-FROM oven/bun:1.4.5-slim@sha256:b780593f3e10918cbdaec3d5a08d52224b9198069a65eb47812085c2ec007643
+FROM oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d
 COPY --from=node /usr/local/bin/node /usr/local/bin/node
 
 RUN apt-get update \
