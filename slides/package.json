@@ -11,9 +11,9 @@
     "hono": "4.13.23"
   },
   "devDependencies": {
-    "@slidev/cli": "53.2.1",
+    "@slidev/cli": "53.5.2",
     "@slidev/theme-default": "0.25.0",
-    "playwright-chromium": "1.65.2"
+    "playwright-chromium": "1.66.1"
   },
   "overrides": {
     "dompurify": "^3.5.1",
